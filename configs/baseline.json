@@ -1,0 +1,9 @@
+{
+  "model": "P1",
+  "encoder": "sentence-transformers/all-MiniLM-L6-v2",
+  "beta": 1.0,
+  "gamma": 0.5,
+  "lambda": 0.0001,
+  "seed": 42,
+  "optimizer": {"method": "L-BFGS-B", "jac": true, "bounds": null, "maxiter": 100, "maxfun": 1000, "maxcor": 10, "maxls": 20, "ftol": 1e-6, "gtol": 1e-5}
+}

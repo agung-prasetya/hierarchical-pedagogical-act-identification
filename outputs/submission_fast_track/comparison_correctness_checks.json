@@ -1,0 +1,9 @@
+{
+  "parameters": "P1 iteration 30",
+  "training_examples": 1325,
+  "A1_single_block_matches_P1": 893,
+  "A1_multi_block_standard_tree_changes": 141,
+  "A2_standard_matches_P1": 1325,
+  "A2_strictly_smaller_loss_on_same_tree": 90,
+  "A2_additivity_checks_passed": 1325
+}

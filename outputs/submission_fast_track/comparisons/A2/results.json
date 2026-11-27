@@ -1,0 +1,3771 @@
+{
+  "candidates": [
+    {
+      "order": 0,
+      "iteration": 5,
+      "checkpoint": {
+        "configuration_identity": "d6e4b8083f90bef07aca4ca102000ed4f41541aa0669f4f14a93267b0c309827",
+        "iteration": 5,
+        "objective": 3.1121431865239852,
+        "parameters_sha256": "7fdce22dd68e18f417e0b40a5133bb1821b1fa0d3f359d7541c7ec775ee3331e",
+        "state_kind": "parameters_only"
+      },
+      "parameters_path": "checkpoints/iteration-000005/theta.npy",
+      "validation": {
+        "structure": {
+          "including_root": {
+            "tp": 194,
+            "fp": 27,
+            "fn": 27,
+            "predicted": 221,
+            "gold": 221,
+            "precision": {
+              "value": 0.8778280542986425,
+              "numerator": 194,
+              "denominator": 221,
+              "eligible_utterances": 111
+            },
+            "recall": {
+              "value": 0.8778280542986425,
+              "numerator": 194,
+              "denominator": 221,
+              "eligible_utterances": 111
+            },
+            "f1": {
+              "value": 0.8778280542986425,
+              "numerator": 388,
+              "denominator": 442,
+              "eligible_utterances": 111
+            }
+          },
+          "excluding_root": {
+            "tp": 83,
+            "fp": 27,
+            "fn": 27,
+            "predicted": 110,
+            "gold": 110,
+            "precision": {
+              "value": 0.7545454545454545,
+              "numerator": 83,
+              "denominator": 110,
+              "eligible_utterances": 57
+            },
+            "recall": {
+              "value": 0.7545454545454545,
+              "numerator": 83,
+              "denominator": 110,
+              "eligible_utterances": 57
+            },
+            "f1": {
+              "value": 0.7545454545454545,
+              "numerator": 166,
+              "denominator": 220,
+              "eligible_utterances": 57
+            }
+          },
+          "exact_n_ge_2": {
+            "value": 0.8108108108108109,
+            "numerator": 90,
+            "denominator": 111,
+            "eligible_utterances": 111
+          },
+          "exact_n_ge_3": {
+            "value": 0.631578947368421,
+            "numerator": 36,
+            "denominator": 57,
+            "eligible_utterances": 57
+          }
+        },
+        "oracle": {
+          "accuracy": {
+            "value": 0.568659127625202,
+            "numerator": 352,
+            "denominator": 619,
+            "eligible_utterances": 177
+          },
+          "per_class": {
+            "SE": {
+              "tp": 6,
+              "fp": 4,
+              "fn": 50,
+              "predicted": 10,
+              "gold": 56,
+              "precision": {
+                "value": 0.6,
+                "numerator": 6,
+                "denominator": 10,
+                "eligible_utterances": 177
+              },
+              "recall": {
+                "value": 0.10714285714285714,
+                "numerator": 6,
+                "denominator": 56,
+                "eligible_utterances": 177
+              },
+              "f1": {
+                "value": 0.18181818181818182,
+                "numerator": 12,
+                "denominator": 66,
+                "eligible_utterances": 177
+              },
+              "support": 56
+            },
+            "TSS": {
+              "tp": 25,
+              "fp": 61,
+              "fn": 54,
+              "predicted": 86,
+              "gold": 79,
+              "precision": {
+                "value": 0.29069767441860467,
+                "numerator": 25,
+                "denominator": 86,
+                "eligible_utterances": 177
+              },
+              "recall": {
+                "value": 0.31645569620253167,
+                "numerator": 25,
+                "denominator": 79,
+                "eligible_utterances": 177
+              },
+              "f1": {
+                "value": 0.30303030303030304,
+                "numerator": 50,
+                "denominator": 165,
+                "eligible_utterances": 177
+              },
+              "support": 79
+            },
+            "TE": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 59,
+              "predicted": 0,
+              "gold": 59,
+              "precision": {
+                "value": "N/A",
+                "numerator": 0,
+                "denominator": 0,
+                "eligible_utterances": 177
+              },
+              "recall": {
+                "value": 0.0,
+                "numerator": 0,
+                "denominator": 59,
+                "eligible_utterances": 177
+              },
+              "f1": {
+                "value": 0.0,
+                "numerator": 0,
+                "denominator": 59,
+                "eligible_utterances": 177
+              },
+              "support": 59
+            },
+            "NM": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 62,
+              "predicted": 0,
+              "gold": 62,
+              "precision": {
+                "value": "N/A",
+                "numerator": 0,
+                "denominator": 0,
+                "eligible_utterances": 177
+              },
+              "recall": {
+                "value": 0.0,
+                "numerator": 0,
+                "denominator": 62,
+                "eligible_utterances": 177
+              },
+              "f1": {
+                "value": 0.0,
+                "numerator": 0,
+                "denominator": 62,
+                "eligible_utterances": 177
+              },
+              "support": 62
+            },
+            "NULL": {
+              "tp": 321,
+              "fp": 202,
+              "fn": 42,
+              "predicted": 523,
+              "gold": 363,
+              "precision": {
+                "value": 0.6137667304015296,
+                "numerator": 321,
+                "denominator": 523,
+                "eligible_utterances": 177
+              },
+              "recall": {
+                "value": 0.8842975206611571,
+                "numerator": 321,
+                "denominator": 363,
+                "eligible_utterances": 177
+              },
+              "f1": {
+                "value": 0.7246049661399548,
+                "numerator": 642,
+                "denominator": 886,
+                "eligible_utterances": 177
+              },
+              "support": 363
+            }
+          },
+          "macro_f1": {
+            "five_labels": {
+              "value": 0.24189069019768797,
+              "denominator": 5,
+              "defined_class_scores": 5,
+              "eligible_utterances": 177
+            },
+            "four_acts": {
+              "value": 0.12121212121212122,
+              "denominator": 4,
+              "defined_class_scores": 4,
+              "eligible_utterances": 177
+            },
+            "eligible_nodes": 619
+          },
+          "leaf_macro_f1": {
+            "five_labels": {
+              "value": 0.15125,
+              "denominator": 5,
+              "defined_class_scores": 5,
+              "eligible_utterances": 177
+            },
+            "four_acts": {
+              "value": 0.0,
+              "denominator": 4,
+              "defined_class_scores": 4,
+              "eligible_utterances": 177
+            },
+            "eligible_nodes": 398
+          },
+          "internal_macro_f1": {
+            "five_labels": {
+              "value": 0.270978258654767,
+              "denominator": 5,
+              "defined_class_scores": 5,
+              "eligible_utterances": 111
+            },
+            "four_acts": {
+              "value": 0.17815371762740184,
+              "denominator": 4,
+              "defined_class_scores": 4,
+              "eligible_utterances": 111
+            },
+            "eligible_nodes": 221
+          },
+          "confusion_matrix": {
+            "labels": [
+              "SE",
+              "TSS",
+              "TE",
+              "NM",
+              "NULL"
+            ],
+            "counts": [
+              [
+                6,
+                7,
+                0,
+                0,
+                43
+              ],
+              [
+                1,
+                25,
+                0,
+                0,
+                53
+              ],
+              [
+                0,
+                10,
+                0,
+                0,
+                49
+              ],
+              [
+                1,
+                4,
+                0,
+                0,
+                57
+              ],
+              [
+                2,
+                40,
+                0,
+                0,
+                321
+              ]
+            ],
+            "eligible_nodes": 619,
+            "eligible_utterances": 177
+          }
+        },
+        "joint": {
+          "all_nodes": {
+            "tp": 340,
+            "fp": 279,
+            "fn": 279,
+            "predicted": 619,
+            "gold": 619,
+            "precision": {
+              "value": 0.5492730210016155,
+              "numerator": 340,
+              "denominator": 619,
+              "eligible_utterances": 177
+            },
+            "recall": {
+              "value": 0.5492730210016155,
+              "numerator": 340,
+              "denominator": 619,
+              "eligible_utterances": 177
+            },
+            "f1": {
+              "value": 0.5492730210016155,
+              "numerator": 680,
+              "denominator": 1238,
+              "eligible_utterances": 177
+            }
+          },
+          "non_null": {
+            "tp": 31,
+            "fp": 59,
+            "fn": 225,
+            "predicted": 90,
+            "gold": 256,
+            "precision": {
+              "value": 0.34444444444444444,
+              "numerator": 31,
+              "denominator": 90,
+              "eligible_utterances": 177
+            },
+            "recall": {
+              "value": 0.12109375,
+              "numerator": 31,
+              "denominator": 256,
+              "eligible_utterances": 177
+            },
+            "f1": {
+              "value": 0.1791907514450867,
+              "numerator": 62,
+              "denominator": 346,
+              "eligible_utterances": 177
+            }
+          },
+          "leaf_non_null": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 156,
+            "predicted": 0,
+            "gold": 156,
+            "precision": {
+              "value": "N/A",
+              "numerator": 0,
+              "denominator": 0,
+              "eligible_utterances": 177
+            },
+            "recall": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 156,
+              "eligible_utterances": 177
+            },
+            "f1": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 156,
+              "eligible_utterances": 177
+            }
+          },
+          "internal_non_null": {
+            "tp": 31,
+            "fp": 59,
+            "fn": 69,
+            "predicted": 90,
+            "gold": 100,
+            "precision": {
+              "value": 0.34444444444444444,
+              "numerator": 31,
+              "denominator": 90,
+              "eligible_utterances": 111
+            },
+            "recall": {
+              "value": 0.31,
+              "numerator": 31,
+              "denominator": 100,
+              "eligible_utterances": 111
+            },
+            "f1": {
+              "value": 0.3263157894736842,
+              "numerator": 62,
+              "denominator": 190,
+              "eligible_utterances": 111
+            }
+          },
+          "per_class": {
+            "SE": {
+              "tp": 6,
+              "fp": 4,
+              "fn": 50,
+              "predicted": 10,
+              "gold": 56,
+              "precision": {
+                "value": 0.6,
+                "numerator": 6,
+                "denominator": 10,
+                "eligible_utterances": 177
+              },
+              "recall": {
+                "value": 0.10714285714285714,
+                "numerator": 6,
+                "denominator": 56,
+                "eligible_utterances": 177
+              },
+              "f1": {
+                "value": 0.18181818181818182,
+                "numerator": 12,
+                "denominator": 66,
+                "eligible_utterances": 177
+              }
+            },
+            "TSS": {
+              "tp": 25,
+              "fp": 55,
+              "fn": 54,
+              "predicted": 80,
+              "gold": 79,
+              "precision": {
+                "value": 0.3125,
+                "numerator": 25,
+                "denominator": 80,
+                "eligible_utterances": 177
+              },
+              "recall": {
+                "value": 0.31645569620253167,
+                "numerator": 25,
+                "denominator": 79,
+                "eligible_utterances": 177
+              },
+              "f1": {
+                "value": 0.31446540880503143,
+                "numerator": 50,
+                "denominator": 159,
+                "eligible_utterances": 177
+              }
+            },
+            "TE": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 59,
+              "predicted": 0,
+              "gold": 59,
+              "precision": {
+                "value": "N/A",
+                "numerator": 0,
+                "denominator": 0,
+                "eligible_utterances": 177
+              },
+              "recall": {
+                "value": 0.0,
+                "numerator": 0,
+                "denominator": 59,
+                "eligible_utterances": 177
+              },
+              "f1": {
+                "value": 0.0,
+                "numerator": 0,
+                "denominator": 59,
+                "eligible_utterances": 177
+              }
+            },
+            "NM": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 62,
+              "predicted": 0,
+              "gold": 62,
+              "precision": {
+                "value": "N/A",
+                "numerator": 0,
+                "denominator": 0,
+                "eligible_utterances": 177
+              },
+              "recall": {
+                "value": 0.0,
+                "numerator": 0,
+                "denominator": 62,
+                "eligible_utterances": 177
+              },
+              "f1": {
+                "value": 0.0,
+                "numerator": 0,
+                "denominator": 62,
+                "eligible_utterances": 177
+              }
+            },
+            "NULL": {
+              "tp": 309,
+              "fp": 220,
+              "fn": 54,
+              "predicted": 529,
+              "gold": 363,
+              "precision": {
+                "value": 0.5841209829867675,
+                "numerator": 309,
+                "denominator": 529,
+                "eligible_utterances": 177
+              },
+              "recall": {
+                "value": 0.8512396694214877,
+                "numerator": 309,
+                "denominator": 363,
+                "eligible_utterances": 177
+              },
+              "f1": {
+                "value": 0.6928251121076233,
+                "numerator": 618,
+                "denominator": 892,
+                "eligible_utterances": 177
+              }
+            }
+          },
+          "strict_all": {
+            "value": 0.10734463276836158,
+            "numerator": 19,
+            "denominator": 177,
+            "eligible_utterances": 177
+          },
+          "strict_multi_clause": {
+            "value": 0.17117117117117117,
+            "numerator": 19,
+            "denominator": 111,
+            "eligible_utterances": 111
+          }
+        },
+        "leaf": {
+          "accuracy": {
+            "value": 0.6080402010050251,
+            "numerator": 242,
+            "denominator": 398,
+            "eligible_utterances": 177
+          },
+          "macro_f1": {
+            "five_labels": {
+              "value": 0.15125,
+              "denominator": 5,
+              "defined_class_scores": 5,
+              "eligible_utterances": 177
+            },
+            "four_acts": {
+              "value": 0.0,
+              "denominator": 4,
+              "defined_class_scores": 4,
+              "eligible_utterances": 177
+            },
+            "eligible_nodes": 398
+          },
+          "per_class": {
+            "SE": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 28,
+              "predicted": 0,
+              "gold": 28,
+              "precision": {
+                "value": "N/A",
+                "numerator": 0,
+                "denominator": 0,
+                "eligible_utterances": 177
+              },
+              "recall": {
+                "value": 0.0,
+                "numerator": 0,
+                "denominator": 28,
+                "eligible_utterances": 177
+              },
+              "f1": {
+                "value": 0.0,
+                "numerator": 0,
+                "denominator": 28,
+                "eligible_utterances": 177
+              },
+              "support": 28
+            },
+            "TSS": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 39,
+              "predicted": 0,
+              "gold": 39,
+              "precision": {
+                "value": "N/A",
+                "numerator": 0,
+                "denominator": 0,
+                "eligible_utterances": 177
+              },
+              "recall": {
+                "value": 0.0,
+                "numerator": 0,
+                "denominator": 39,
+                "eligible_utterances": 177
+              },
+              "f1": {
+                "value": 0.0,
+                "numerator": 0,
+                "denominator": 39,
+                "eligible_utterances": 177
+              },
+              "support": 39
+            },
+            "TE": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 37,
+              "predicted": 0,
+              "gold": 37,
+              "precision": {
+                "value": "N/A",
+                "numerator": 0,
+                "denominator": 0,
+                "eligible_utterances": 177
+              },
+              "recall": {
+                "value": 0.0,
+                "numerator": 0,
+                "denominator": 37,
+                "eligible_utterances": 177
+              },
+              "f1": {
+                "value": 0.0,
+                "numerator": 0,
+                "denominator": 37,
+                "eligible_utterances": 177
+              },
+              "support": 37
+            },
+            "NM": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 52,
+              "predicted": 0,
+              "gold": 52,
+              "precision": {
+                "value": "N/A",
+                "numerator": 0,
+                "denominator": 0,
+                "eligible_utterances": 177
+              },
+              "recall": {
+                "value": 0.0,
+                "numerator": 0,
+                "denominator": 52,
+                "eligible_utterances": 177
+              },
+              "f1": {
+                "value": 0.0,
+                "numerator": 0,
+                "denominator": 52,
+                "eligible_utterances": 177
+              },
+              "support": 52
+            },
+            "NULL": {
+              "tp": 242,
+              "fp": 156,
+              "fn": 0,
+              "predicted": 398,
+              "gold": 242,
+              "precision": {
+                "value": 0.6080402010050251,
+                "numerator": 242,
+                "denominator": 398,
+                "eligible_utterances": 177
+              },
+              "recall": {
+                "value": 1.0,
+                "numerator": 242,
+                "denominator": 242,
+                "eligible_utterances": 177
+              },
+              "f1": {
+                "value": 0.75625,
+                "numerator": 484,
+                "denominator": 640,
+                "eligible_utterances": 177
+              },
+              "support": 242
+            }
+          },
+          "confusion_matrix": {
+            "labels": [
+              "SE",
+              "TSS",
+              "TE",
+              "NM",
+              "NULL"
+            ],
+            "counts": [
+              [
+                0,
+                0,
+                0,
+                0,
+                28
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                39
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                37
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                52
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                242
+              ]
+            ]
+          }
+        }
+      }
+    },
+    {
+      "order": 1,
+      "iteration": 10,
+      "checkpoint": {
+        "configuration_identity": "d6e4b8083f90bef07aca4ca102000ed4f41541aa0669f4f14a93267b0c309827",
+        "iteration": 10,
+        "objective": 2.72460704524501,
+        "parameters_sha256": "b7490e76dea474b405569b228a28fe00f1bdfea8cb33cbd4b0dea664dd9f3ac0",
+        "state_kind": "parameters_only"
+      },
+      "parameters_path": "checkpoints/iteration-000010/theta.npy",
+      "validation": {
+        "structure": {
+          "including_root": {
+            "tp": 189,
+            "fp": 32,
+            "fn": 32,
+            "predicted": 221,
+            "gold": 221,
+            "precision": {
+              "value": 0.8552036199095022,
+              "numerator": 189,
+              "denominator": 221,
+              "eligible_utterances": 111
+            },
+            "recall": {
+              "value": 0.8552036199095022,
+              "numerator": 189,
+              "denominator": 221,
+              "eligible_utterances": 111
+            },
+            "f1": {
+              "value": 0.8552036199095022,
+              "numerator": 378,
+              "denominator": 442,
+              "eligible_utterances": 111
+            }
+          },
+          "excluding_root": {
+            "tp": 78,
+            "fp": 32,
+            "fn": 32,
+            "predicted": 110,
+            "gold": 110,
+            "precision": {
+              "value": 0.7090909090909091,
+              "numerator": 78,
+              "denominator": 110,
+              "eligible_utterances": 57
+            },
+            "recall": {
+              "value": 0.7090909090909091,
+              "numerator": 78,
+              "denominator": 110,
+              "eligible_utterances": 57
+            },
+            "f1": {
+              "value": 0.7090909090909091,
+              "numerator": 156,
+              "denominator": 220,
+              "eligible_utterances": 57
+            }
+          },
+          "exact_n_ge_2": {
+            "value": 0.7837837837837838,
+            "numerator": 87,
+            "denominator": 111,
+            "eligible_utterances": 111
+          },
+          "exact_n_ge_3": {
+            "value": 0.5789473684210527,
+            "numerator": 33,
+            "denominator": 57,
+            "eligible_utterances": 57
+          }
+        },
+        "oracle": {
+          "accuracy": {
+            "value": 0.5993537964458805,
+            "numerator": 371,
+            "denominator": 619,
+            "eligible_utterances": 177
+          },
+          "per_class": {
+            "SE": {
+              "tp": 9,
+              "fp": 3,
+              "fn": 47,
+              "predicted": 12,
+              "gold": 56,
+              "precision": {
+                "value": 0.75,
+                "numerator": 9,
+                "denominator": 12,
+                "eligible_utterances": 177
+              },
+              "recall": {
+                "value": 0.16071428571428573,
+                "numerator": 9,
+                "denominator": 56,
+                "eligible_utterances": 177
+              },
+              "f1": {
+                "value": 0.2647058823529412,
+                "numerator": 18,
+                "denominator": 68,
+                "eligible_utterances": 177
+              },
+              "support": 56
+            },
+            "TSS": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 79,
+              "predicted": 0,
+              "gold": 79,
+              "precision": {
+                "value": "N/A",
+                "numerator": 0,
+                "denominator": 0,
+                "eligible_utterances": 177
+              },
+              "recall": {
+                "value": 0.0,
+                "numerator": 0,
+                "denominator": 79,
+                "eligible_utterances": 177
+              },
+              "f1": {
+                "value": 0.0,
+                "numerator": 0,
+                "denominator": 79,
+                "eligible_utterances": 177
+              },
+              "support": 79
+            },
+            "TE": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 59,
+              "predicted": 0,
+              "gold": 59,
+              "precision": {
+                "value": "N/A",
+                "numerator": 0,
+                "denominator": 0,
+                "eligible_utterances": 177
+              },
+              "recall": {
+                "value": 0.0,
+                "numerator": 0,
+                "denominator": 59,
+                "eligible_utterances": 177
+              },
+              "f1": {
+                "value": 0.0,
+                "numerator": 0,
+                "denominator": 59,
+                "eligible_utterances": 177
+              },
+              "support": 59
+            },
+            "NM": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 62,
+              "predicted": 0,
+              "gold": 62,
+              "precision": {
+                "value": "N/A",
+                "numerator": 0,
+                "denominator": 0,
+                "eligible_utterances": 177
+              },
+              "recall": {
+                "value": 0.0,
+                "numerator": 0,
+                "denominator": 62,
+                "eligible_utterances": 177
+              },
+              "f1": {
+                "value": 0.0,
+                "numerator": 0,
+                "denominator": 62,
+                "eligible_utterances": 177
+              },
+              "support": 62
+            },
+            "NULL": {
+              "tp": 362,
+              "fp": 245,
+              "fn": 1,
+              "predicted": 607,
+              "gold": 363,
+              "precision": {
+                "value": 0.5963756177924218,
+                "numerator": 362,
+                "denominator": 607,
+                "eligible_utterances": 177
+              },
+              "recall": {
+                "value": 0.9972451790633609,
+                "numerator": 362,
+                "denominator": 363,
+                "eligible_utterances": 177
+              },
+              "f1": {
+                "value": 0.7463917525773196,
+                "numerator": 724,
+                "denominator": 970,
+                "eligible_utterances": 177
+              },
+              "support": 363
+            }
+          },
+          "macro_f1": {
+            "five_labels": {
+              "value": 0.20221952698605214,
+              "denominator": 5,
+              "defined_class_scores": 5,
+              "eligible_utterances": 177
+            },
+            "four_acts": {
+              "value": 0.0661764705882353,
+              "denominator": 4,
+              "defined_class_scores": 4,
+              "eligible_utterances": 177
+            },
+            "eligible_nodes": 619
+          },
+          "leaf_macro_f1": {
+            "five_labels": {
+              "value": 0.15125,
+              "denominator": 5,
+              "defined_class_scores": 5,
+              "eligible_utterances": 177
+            },
+            "four_acts": {
+              "value": 0.0,
+              "denominator": 4,
+              "defined_class_scores": 4,
+              "eligible_utterances": 177
+            },
+            "eligible_nodes": 398
+          },
+          "internal_macro_f1": {
+            "five_labels": {
+              "value": 0.23545454545454544,
+              "denominator": 5,
+              "defined_class_scores": 5,
+              "eligible_utterances": 111
+            },
+            "four_acts": {
+              "value": 0.1125,
+              "denominator": 4,
+              "defined_class_scores": 4,
+              "eligible_utterances": 111
+            },
+            "eligible_nodes": 221
+          },
+          "confusion_matrix": {
+            "labels": [
+              "SE",
+              "TSS",
+              "TE",
+              "NM",
+              "NULL"
+            ],
+            "counts": [
+              [
+                9,
+                0,
+                0,
+                0,
+                47
+              ],
+              [
+                1,
+                0,
+                0,
+                0,
+                78
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                59
+              ],
+              [
+                1,
+                0,
+                0,
+                0,
+                61
+              ],
+              [
+                1,
+                0,
+                0,
+                0,
+                362
+              ]
+            ],
+            "eligible_nodes": 619,
+            "eligible_utterances": 177
+          }
+        },
+        "joint": {
+          "all_nodes": {
+            "tp": 340,
+            "fp": 279,
+            "fn": 279,
+            "predicted": 619,
+            "gold": 619,
+            "precision": {
+              "value": 0.5492730210016155,
+              "numerator": 340,
+              "denominator": 619,
+              "eligible_utterances": 177
+            },
+            "recall": {
+              "value": 0.5492730210016155,
+              "numerator": 340,
+              "denominator": 619,
+              "eligible_utterances": 177
+            },
+            "f1": {
+              "value": 0.5492730210016155,
+              "numerator": 680,
+              "denominator": 1238,
+              "eligible_utterances": 177
+            }
+          },
+          "non_null": {
+            "tp": 8,
+            "fp": 3,
+            "fn": 248,
+            "predicted": 11,
+            "gold": 256,
+            "precision": {
+              "value": 0.7272727272727273,
+              "numerator": 8,
+              "denominator": 11,
+              "eligible_utterances": 177
+            },
+            "recall": {
+              "value": 0.03125,
+              "numerator": 8,
+              "denominator": 256,
+              "eligible_utterances": 177
+            },
+            "f1": {
+              "value": 0.0599250936329588,
+              "numerator": 16,
+              "denominator": 267,
+              "eligible_utterances": 177
+            }
+          },
+          "leaf_non_null": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 156,
+            "predicted": 0,
+            "gold": 156,
+            "precision": {
+              "value": "N/A",
+              "numerator": 0,
+              "denominator": 0,
+              "eligible_utterances": 177
+            },
+            "recall": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 156,
+              "eligible_utterances": 177
+            },
+            "f1": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 156,
+              "eligible_utterances": 177
+            }
+          },
+          "internal_non_null": {
+            "tp": 8,
+            "fp": 3,
+            "fn": 92,
+            "predicted": 11,
+            "gold": 100,
+            "precision": {
+              "value": 0.7272727272727273,
+              "numerator": 8,
+              "denominator": 11,
+              "eligible_utterances": 111
+            },
+            "recall": {
+              "value": 0.08,
+              "numerator": 8,
+              "denominator": 100,
+              "eligible_utterances": 111
+            },
+            "f1": {
+              "value": 0.14414414414414414,
+              "numerator": 16,
+              "denominator": 111,
+              "eligible_utterances": 111
+            }
+          },
+          "per_class": {
+            "SE": {
+              "tp": 8,
+              "fp": 3,
+              "fn": 48,
+              "predicted": 11,
+              "gold": 56,
+              "precision": {
+                "value": 0.7272727272727273,
+                "numerator": 8,
+                "denominator": 11,
+                "eligible_utterances": 177
+              },
+              "recall": {
+                "value": 0.14285714285714285,
+                "numerator": 8,
+                "denominator": 56,
+                "eligible_utterances": 177
+              },
+              "f1": {
+                "value": 0.23880597014925373,
+                "numerator": 16,
+                "denominator": 67,
+                "eligible_utterances": 177
+              }
+            },
+            "TSS": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 79,
+              "predicted": 0,
+              "gold": 79,
+              "precision": {
+                "value": "N/A",
+                "numerator": 0,
+                "denominator": 0,
+                "eligible_utterances": 177
+              },
+              "recall": {
+                "value": 0.0,
+                "numerator": 0,
+                "denominator": 79,
+                "eligible_utterances": 177
+              },
+              "f1": {
+                "value": 0.0,
+                "numerator": 0,
+                "denominator": 79,
+                "eligible_utterances": 177
+              }
+            },
+            "TE": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 59,
+              "predicted": 0,
+              "gold": 59,
+              "precision": {
+                "value": "N/A",
+                "numerator": 0,
+                "denominator": 0,
+                "eligible_utterances": 177
+              },
+              "recall": {
+                "value": 0.0,
+                "numerator": 0,
+                "denominator": 59,
+                "eligible_utterances": 177
+              },
+              "f1": {
+                "value": 0.0,
+                "numerator": 0,
+                "denominator": 59,
+                "eligible_utterances": 177
+              }
+            },
+            "NM": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 62,
+              "predicted": 0,
+              "gold": 62,
+              "precision": {
+                "value": "N/A",
+                "numerator": 0,
+                "denominator": 0,
+                "eligible_utterances": 177
+              },
+              "recall": {
+                "value": 0.0,
+                "numerator": 0,
+                "denominator": 62,
+                "eligible_utterances": 177
+              },
+              "f1": {
+                "value": 0.0,
+                "numerator": 0,
+                "denominator": 62,
+                "eligible_utterances": 177
+              }
+            },
+            "NULL": {
+              "tp": 332,
+              "fp": 276,
+              "fn": 31,
+              "predicted": 608,
+              "gold": 363,
+              "precision": {
+                "value": 0.5460526315789473,
+                "numerator": 332,
+                "denominator": 608,
+                "eligible_utterances": 177
+              },
+              "recall": {
+                "value": 0.9146005509641874,
+                "numerator": 332,
+                "denominator": 363,
+                "eligible_utterances": 177
+              },
+              "f1": {
+                "value": 0.6838311019567456,
+                "numerator": 664,
+                "denominator": 971,
+                "eligible_utterances": 177
+              }
+            }
+          },
+          "strict_all": {
+            "value": 0.03389830508474576,
+            "numerator": 6,
+            "denominator": 177,
+            "eligible_utterances": 177
+          },
+          "strict_multi_clause": {
+            "value": 0.05405405405405406,
+            "numerator": 6,
+            "denominator": 111,
+            "eligible_utterances": 111
+          }
+        },
+        "leaf": {
+          "accuracy": {
+            "value": 0.6080402010050251,
+            "numerator": 242,
+            "denominator": 398,
+            "eligible_utterances": 177
+          },
+          "macro_f1": {
+            "five_labels": {
+              "value": 0.15125,
+              "denominator": 5,
+              "defined_class_scores": 5,
+              "eligible_utterances": 177
+            },
+            "four_acts": {
+              "value": 0.0,
+              "denominator": 4,
+              "defined_class_scores": 4,
+              "eligible_utterances": 177
+            },
+            "eligible_nodes": 398
+          },
+          "per_class": {
+            "SE": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 28,
+              "predicted": 0,
+              "gold": 28,
+              "precision": {
+                "value": "N/A",
+                "numerator": 0,
+                "denominator": 0,
+                "eligible_utterances": 177
+              },
+              "recall": {
+                "value": 0.0,
+                "numerator": 0,
+                "denominator": 28,
+                "eligible_utterances": 177
+              },
+              "f1": {
+                "value": 0.0,
+                "numerator": 0,
+                "denominator": 28,
+                "eligible_utterances": 177
+              },
+              "support": 28
+            },
+            "TSS": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 39,
+              "predicted": 0,
+              "gold": 39,
+              "precision": {
+                "value": "N/A",
+                "numerator": 0,
+                "denominator": 0,
+                "eligible_utterances": 177
+              },
+              "recall": {
+                "value": 0.0,
+                "numerator": 0,
+                "denominator": 39,
+                "eligible_utterances": 177
+              },
+              "f1": {
+                "value": 0.0,
+                "numerator": 0,
+                "denominator": 39,
+                "eligible_utterances": 177
+              },
+              "support": 39
+            },
+            "TE": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 37,
+              "predicted": 0,
+              "gold": 37,
+              "precision": {
+                "value": "N/A",
+                "numerator": 0,
+                "denominator": 0,
+                "eligible_utterances": 177
+              },
+              "recall": {
+                "value": 0.0,
+                "numerator": 0,
+                "denominator": 37,
+                "eligible_utterances": 177
+              },
+              "f1": {
+                "value": 0.0,
+                "numerator": 0,
+                "denominator": 37,
+                "eligible_utterances": 177
+              },
+              "support": 37
+            },
+            "NM": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 52,
+              "predicted": 0,
+              "gold": 52,
+              "precision": {
+                "value": "N/A",
+                "numerator": 0,
+                "denominator": 0,
+                "eligible_utterances": 177
+              },
+              "recall": {
+                "value": 0.0,
+                "numerator": 0,
+                "denominator": 52,
+                "eligible_utterances": 177
+              },
+              "f1": {
+                "value": 0.0,
+                "numerator": 0,
+                "denominator": 52,
+                "eligible_utterances": 177
+              },
+              "support": 52
+            },
+            "NULL": {
+              "tp": 242,
+              "fp": 156,
+              "fn": 0,
+              "predicted": 398,
+              "gold": 242,
+              "precision": {
+                "value": 0.6080402010050251,
+                "numerator": 242,
+                "denominator": 398,
+                "eligible_utterances": 177
+              },
+              "recall": {
+                "value": 1.0,
+                "numerator": 242,
+                "denominator": 242,
+                "eligible_utterances": 177
+              },
+              "f1": {
+                "value": 0.75625,
+                "numerator": 484,
+                "denominator": 640,
+                "eligible_utterances": 177
+              },
+              "support": 242
+            }
+          },
+          "confusion_matrix": {
+            "labels": [
+              "SE",
+              "TSS",
+              "TE",
+              "NM",
+              "NULL"
+            ],
+            "counts": [
+              [
+                0,
+                0,
+                0,
+                0,
+                28
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                39
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                37
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                52
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                242
+              ]
+            ]
+          }
+        }
+      }
+    },
+    {
+      "order": 2,
+      "iteration": 15,
+      "checkpoint": {
+        "configuration_identity": "d6e4b8083f90bef07aca4ca102000ed4f41541aa0669f4f14a93267b0c309827",
+        "iteration": 15,
+        "objective": 2.4035512780084507,
+        "parameters_sha256": "6c76fe6c04f1eb37258fd83633f2e25d224f96a10410ee3b52e129349c70cf31",
+        "state_kind": "parameters_only"
+      },
+      "parameters_path": "checkpoints/iteration-000015/theta.npy",
+      "validation": {
+        "structure": {
+          "including_root": {
+            "tp": 191,
+            "fp": 30,
+            "fn": 30,
+            "predicted": 221,
+            "gold": 221,
+            "precision": {
+              "value": 0.8642533936651584,
+              "numerator": 191,
+              "denominator": 221,
+              "eligible_utterances": 111
+            },
+            "recall": {
+              "value": 0.8642533936651584,
+              "numerator": 191,
+              "denominator": 221,
+              "eligible_utterances": 111
+            },
+            "f1": {
+              "value": 0.8642533936651584,
+              "numerator": 382,
+              "denominator": 442,
+              "eligible_utterances": 111
+            }
+          },
+          "excluding_root": {
+            "tp": 80,
+            "fp": 30,
+            "fn": 30,
+            "predicted": 110,
+            "gold": 110,
+            "precision": {
+              "value": 0.7272727272727273,
+              "numerator": 80,
+              "denominator": 110,
+              "eligible_utterances": 57
+            },
+            "recall": {
+              "value": 0.7272727272727273,
+              "numerator": 80,
+              "denominator": 110,
+              "eligible_utterances": 57
+            },
+            "f1": {
+              "value": 0.7272727272727273,
+              "numerator": 160,
+              "denominator": 220,
+              "eligible_utterances": 57
+            }
+          },
+          "exact_n_ge_2": {
+            "value": 0.7927927927927928,
+            "numerator": 88,
+            "denominator": 111,
+            "eligible_utterances": 111
+          },
+          "exact_n_ge_3": {
+            "value": 0.5964912280701754,
+            "numerator": 34,
+            "denominator": 57,
+            "eligible_utterances": 57
+          }
+        },
+        "oracle": {
+          "accuracy": {
+            "value": 0.6009693053311793,
+            "numerator": 372,
+            "denominator": 619,
+            "eligible_utterances": 177
+          },
+          "per_class": {
+            "SE": {
+              "tp": 13,
+              "fp": 12,
+              "fn": 43,
+              "predicted": 25,
+              "gold": 56,
+              "precision": {
+                "value": 0.52,
+                "numerator": 13,
+                "denominator": 25,
+                "eligible_utterances": 177
+              },
+              "recall": {
+                "value": 0.23214285714285715,
+                "numerator": 13,
+                "denominator": 56,
+                "eligible_utterances": 177
+              },
+              "f1": {
+                "value": 0.32098765432098764,
+                "numerator": 26,
+                "denominator": 81,
+                "eligible_utterances": 177
+              },
+              "support": 56
+            },
+            "TSS": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 79,
+              "predicted": 0,
+              "gold": 79,
+              "precision": {
+                "value": "N/A",
+                "numerator": 0,
+                "denominator": 0,
+                "eligible_utterances": 177
+              },
+              "recall": {
+                "value": 0.0,
+                "numerator": 0,
+                "denominator": 79,
+                "eligible_utterances": 177
+              },
+              "f1": {
+                "value": 0.0,
+                "numerator": 0,
+                "denominator": 79,
+                "eligible_utterances": 177
+              },
+              "support": 79
+            },
+            "TE": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 59,
+              "predicted": 0,
+              "gold": 59,
+              "precision": {
+                "value": "N/A",
+                "numerator": 0,
+                "denominator": 0,
+                "eligible_utterances": 177
+              },
+              "recall": {
+                "value": 0.0,
+                "numerator": 0,
+                "denominator": 59,
+                "eligible_utterances": 177
+              },
+              "f1": {
+                "value": 0.0,
+                "numerator": 0,
+                "denominator": 59,
+                "eligible_utterances": 177
+              },
+              "support": 59
+            },
+            "NM": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 62,
+              "predicted": 0,
+              "gold": 62,
+              "precision": {
+                "value": "N/A",
+                "numerator": 0,
+                "denominator": 0,
+                "eligible_utterances": 177
+              },
+              "recall": {
+                "value": 0.0,
+                "numerator": 0,
+                "denominator": 62,
+                "eligible_utterances": 177
+              },
+              "f1": {
+                "value": 0.0,
+                "numerator": 0,
+                "denominator": 62,
+                "eligible_utterances": 177
+              },
+              "support": 62
+            },
+            "NULL": {
+              "tp": 359,
+              "fp": 235,
+              "fn": 4,
+              "predicted": 594,
+              "gold": 363,
+              "precision": {
+                "value": 0.6043771043771043,
+                "numerator": 359,
+                "denominator": 594,
+                "eligible_utterances": 177
+              },
+              "recall": {
+                "value": 0.9889807162534435,
+                "numerator": 359,
+                "denominator": 363,
+                "eligible_utterances": 177
+              },
+              "f1": {
+                "value": 0.7502612330198537,
+                "numerator": 718,
+                "denominator": 957,
+                "eligible_utterances": 177
+              },
+              "support": 363
+            }
+          },
+          "macro_f1": {
+            "five_labels": {
+              "value": 0.21424977746816828,
+              "denominator": 5,
+              "defined_class_scores": 5,
+              "eligible_utterances": 177
+            },
+            "four_acts": {
+              "value": 0.08024691358024691,
+              "denominator": 4,
+              "defined_class_scores": 4,
+              "eligible_utterances": 177
+            },
+            "eligible_nodes": 619
+          },
+          "leaf_macro_f1": {
+            "five_labels": {
+              "value": 0.15125,
+              "denominator": 5,
+              "defined_class_scores": 5,
+              "eligible_utterances": 177
+            },
+            "four_acts": {
+              "value": 0.0,
+              "denominator": 4,
+              "defined_class_scores": 4,
+              "eligible_utterances": 177
+            },
+            "eligible_nodes": 398
+          },
+          "internal_macro_f1": {
+            "five_labels": {
+              "value": 0.2457472769478007,
+              "denominator": 5,
+              "defined_class_scores": 5,
+              "eligible_utterances": 111
+            },
+            "four_acts": {
+              "value": 0.12264150943396226,
+              "denominator": 4,
+              "defined_class_scores": 4,
+              "eligible_utterances": 111
+            },
+            "eligible_nodes": 221
+          },
+          "confusion_matrix": {
+            "labels": [
+              "SE",
+              "TSS",
+              "TE",
+              "NM",
+              "NULL"
+            ],
+            "counts": [
+              [
+                13,
+                0,
+                0,
+                0,
+                43
+              ],
+              [
+                6,
+                0,
+                0,
+                0,
+                73
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                59
+              ],
+              [
+                2,
+                0,
+                0,
+                0,
+                60
+              ],
+              [
+                4,
+                0,
+                0,
+                0,
+                359
+              ]
+            ],
+            "eligible_nodes": 619,
+            "eligible_utterances": 177
+          }
+        },
+        "joint": {
+          "all_nodes": {
+            "tp": 347,
+            "fp": 272,
+            "fn": 272,
+            "predicted": 619,
+            "gold": 619,
+            "precision": {
+              "value": 0.5605815831987075,
+              "numerator": 347,
+              "denominator": 619,
+              "eligible_utterances": 177
+            },
+            "recall": {
+              "value": 0.5605815831987075,
+              "numerator": 347,
+              "denominator": 619,
+              "eligible_utterances": 177
+            },
+            "f1": {
+              "value": 0.5605815831987075,
+              "numerator": 694,
+              "denominator": 1238,
+              "eligible_utterances": 177
+            }
+          },
+          "non_null": {
+            "tp": 13,
+            "fp": 11,
+            "fn": 243,
+            "predicted": 24,
+            "gold": 256,
+            "precision": {
+              "value": 0.5416666666666666,
+              "numerator": 13,
+              "denominator": 24,
+              "eligible_utterances": 177
+            },
+            "recall": {
+              "value": 0.05078125,
+              "numerator": 13,
+              "denominator": 256,
+              "eligible_utterances": 177
+            },
+            "f1": {
+              "value": 0.09285714285714286,
+              "numerator": 26,
+              "denominator": 280,
+              "eligible_utterances": 177
+            }
+          },
+          "leaf_non_null": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 156,
+            "predicted": 0,
+            "gold": 156,
+            "precision": {
+              "value": "N/A",
+              "numerator": 0,
+              "denominator": 0,
+              "eligible_utterances": 177
+            },
+            "recall": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 156,
+              "eligible_utterances": 177
+            },
+            "f1": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 156,
+              "eligible_utterances": 177
+            }
+          },
+          "internal_non_null": {
+            "tp": 13,
+            "fp": 11,
+            "fn": 87,
+            "predicted": 24,
+            "gold": 100,
+            "precision": {
+              "value": 0.5416666666666666,
+              "numerator": 13,
+              "denominator": 24,
+              "eligible_utterances": 111
+            },
+            "recall": {
+              "value": 0.13,
+              "numerator": 13,
+              "denominator": 100,
+              "eligible_utterances": 111
+            },
+            "f1": {
+              "value": 0.20967741935483872,
+              "numerator": 26,
+              "denominator": 124,
+              "eligible_utterances": 111
+            }
+          },
+          "per_class": {
+            "SE": {
+              "tp": 13,
+              "fp": 11,
+              "fn": 43,
+              "predicted": 24,
+              "gold": 56,
+              "precision": {
+                "value": 0.5416666666666666,
+                "numerator": 13,
+                "denominator": 24,
+                "eligible_utterances": 177
+              },
+              "recall": {
+                "value": 0.23214285714285715,
+                "numerator": 13,
+                "denominator": 56,
+                "eligible_utterances": 177
+              },
+              "f1": {
+                "value": 0.325,
+                "numerator": 26,
+                "denominator": 80,
+                "eligible_utterances": 177
+              }
+            },
+            "TSS": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 79,
+              "predicted": 0,
+              "gold": 79,
+              "precision": {
+                "value": "N/A",
+                "numerator": 0,
+                "denominator": 0,
+                "eligible_utterances": 177
+              },
+              "recall": {
+                "value": 0.0,
+                "numerator": 0,
+                "denominator": 79,
+                "eligible_utterances": 177
+              },
+              "f1": {
+                "value": 0.0,
+                "numerator": 0,
+                "denominator": 79,
+                "eligible_utterances": 177
+              }
+            },
+            "TE": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 59,
+              "predicted": 0,
+              "gold": 59,
+              "precision": {
+                "value": "N/A",
+                "numerator": 0,
+                "denominator": 0,
+                "eligible_utterances": 177
+              },
+              "recall": {
+                "value": 0.0,
+                "numerator": 0,
+                "denominator": 59,
+                "eligible_utterances": 177
+              },
+              "f1": {
+                "value": 0.0,
+                "numerator": 0,
+                "denominator": 59,
+                "eligible_utterances": 177
+              }
+            },
+            "NM": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 62,
+              "predicted": 0,
+              "gold": 62,
+              "precision": {
+                "value": "N/A",
+                "numerator": 0,
+                "denominator": 0,
+                "eligible_utterances": 177
+              },
+              "recall": {
+                "value": 0.0,
+                "numerator": 0,
+                "denominator": 62,
+                "eligible_utterances": 177
+              },
+              "f1": {
+                "value": 0.0,
+                "numerator": 0,
+                "denominator": 62,
+                "eligible_utterances": 177
+              }
+            },
+            "NULL": {
+              "tp": 334,
+              "fp": 261,
+              "fn": 29,
+              "predicted": 595,
+              "gold": 363,
+              "precision": {
+                "value": 0.561344537815126,
+                "numerator": 334,
+                "denominator": 595,
+                "eligible_utterances": 177
+              },
+              "recall": {
+                "value": 0.9201101928374655,
+                "numerator": 334,
+                "denominator": 363,
+                "eligible_utterances": 177
+              },
+              "f1": {
+                "value": 0.697286012526096,
+                "numerator": 668,
+                "denominator": 958,
+                "eligible_utterances": 177
+              }
+            }
+          },
+          "strict_all": {
+            "value": 0.05649717514124294,
+            "numerator": 10,
+            "denominator": 177,
+            "eligible_utterances": 177
+          },
+          "strict_multi_clause": {
+            "value": 0.09009009009009009,
+            "numerator": 10,
+            "denominator": 111,
+            "eligible_utterances": 111
+          }
+        },
+        "leaf": {
+          "accuracy": {
+            "value": 0.6080402010050251,
+            "numerator": 242,
+            "denominator": 398,
+            "eligible_utterances": 177
+          },
+          "macro_f1": {
+            "five_labels": {
+              "value": 0.15125,
+              "denominator": 5,
+              "defined_class_scores": 5,
+              "eligible_utterances": 177
+            },
+            "four_acts": {
+              "value": 0.0,
+              "denominator": 4,
+              "defined_class_scores": 4,
+              "eligible_utterances": 177
+            },
+            "eligible_nodes": 398
+          },
+          "per_class": {
+            "SE": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 28,
+              "predicted": 0,
+              "gold": 28,
+              "precision": {
+                "value": "N/A",
+                "numerator": 0,
+                "denominator": 0,
+                "eligible_utterances": 177
+              },
+              "recall": {
+                "value": 0.0,
+                "numerator": 0,
+                "denominator": 28,
+                "eligible_utterances": 177
+              },
+              "f1": {
+                "value": 0.0,
+                "numerator": 0,
+                "denominator": 28,
+                "eligible_utterances": 177
+              },
+              "support": 28
+            },
+            "TSS": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 39,
+              "predicted": 0,
+              "gold": 39,
+              "precision": {
+                "value": "N/A",
+                "numerator": 0,
+                "denominator": 0,
+                "eligible_utterances": 177
+              },
+              "recall": {
+                "value": 0.0,
+                "numerator": 0,
+                "denominator": 39,
+                "eligible_utterances": 177
+              },
+              "f1": {
+                "value": 0.0,
+                "numerator": 0,
+                "denominator": 39,
+                "eligible_utterances": 177
+              },
+              "support": 39
+            },
+            "TE": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 37,
+              "predicted": 0,
+              "gold": 37,
+              "precision": {
+                "value": "N/A",
+                "numerator": 0,
+                "denominator": 0,
+                "eligible_utterances": 177
+              },
+              "recall": {
+                "value": 0.0,
+                "numerator": 0,
+                "denominator": 37,
+                "eligible_utterances": 177
+              },
+              "f1": {
+                "value": 0.0,
+                "numerator": 0,
+                "denominator": 37,
+                "eligible_utterances": 177
+              },
+              "support": 37
+            },
+            "NM": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 52,
+              "predicted": 0,
+              "gold": 52,
+              "precision": {
+                "value": "N/A",
+                "numerator": 0,
+                "denominator": 0,
+                "eligible_utterances": 177
+              },
+              "recall": {
+                "value": 0.0,
+                "numerator": 0,
+                "denominator": 52,
+                "eligible_utterances": 177
+              },
+              "f1": {
+                "value": 0.0,
+                "numerator": 0,
+                "denominator": 52,
+                "eligible_utterances": 177
+              },
+              "support": 52
+            },
+            "NULL": {
+              "tp": 242,
+              "fp": 156,
+              "fn": 0,
+              "predicted": 398,
+              "gold": 242,
+              "precision": {
+                "value": 0.6080402010050251,
+                "numerator": 242,
+                "denominator": 398,
+                "eligible_utterances": 177
+              },
+              "recall": {
+                "value": 1.0,
+                "numerator": 242,
+                "denominator": 242,
+                "eligible_utterances": 177
+              },
+              "f1": {
+                "value": 0.75625,
+                "numerator": 484,
+                "denominator": 640,
+                "eligible_utterances": 177
+              },
+              "support": 242
+            }
+          },
+          "confusion_matrix": {
+            "labels": [
+              "SE",
+              "TSS",
+              "TE",
+              "NM",
+              "NULL"
+            ],
+            "counts": [
+              [
+                0,
+                0,
+                0,
+                0,
+                28
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                39
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                37
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                52
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                242
+              ]
+            ]
+          }
+        }
+      }
+    },
+    {
+      "order": 3,
+      "iteration": 20,
+      "checkpoint": {
+        "configuration_identity": "d6e4b8083f90bef07aca4ca102000ed4f41541aa0669f4f14a93267b0c309827",
+        "iteration": 20,
+        "objective": 2.0627691962953776,
+        "parameters_sha256": "4bd66c175514b3b7f86a4ea94973414002494c793825c9e1aeb65b7812c462b8",
+        "state_kind": "parameters_only"
+      },
+      "parameters_path": "checkpoints/iteration-000020/theta.npy",
+      "validation": {
+        "structure": {
+          "including_root": {
+            "tp": 195,
+            "fp": 26,
+            "fn": 26,
+            "predicted": 221,
+            "gold": 221,
+            "precision": {
+              "value": 0.8823529411764706,
+              "numerator": 195,
+              "denominator": 221,
+              "eligible_utterances": 111
+            },
+            "recall": {
+              "value": 0.8823529411764706,
+              "numerator": 195,
+              "denominator": 221,
+              "eligible_utterances": 111
+            },
+            "f1": {
+              "value": 0.8823529411764706,
+              "numerator": 390,
+              "denominator": 442,
+              "eligible_utterances": 111
+            }
+          },
+          "excluding_root": {
+            "tp": 84,
+            "fp": 26,
+            "fn": 26,
+            "predicted": 110,
+            "gold": 110,
+            "precision": {
+              "value": 0.7636363636363637,
+              "numerator": 84,
+              "denominator": 110,
+              "eligible_utterances": 57
+            },
+            "recall": {
+              "value": 0.7636363636363637,
+              "numerator": 84,
+              "denominator": 110,
+              "eligible_utterances": 57
+            },
+            "f1": {
+              "value": 0.7636363636363637,
+              "numerator": 168,
+              "denominator": 220,
+              "eligible_utterances": 57
+            }
+          },
+          "exact_n_ge_2": {
+            "value": 0.8198198198198198,
+            "numerator": 91,
+            "denominator": 111,
+            "eligible_utterances": 111
+          },
+          "exact_n_ge_3": {
+            "value": 0.6491228070175439,
+            "numerator": 37,
+            "denominator": 57,
+            "eligible_utterances": 57
+          }
+        },
+        "oracle": {
+          "accuracy": {
+            "value": 0.6268174474959612,
+            "numerator": 388,
+            "denominator": 619,
+            "eligible_utterances": 177
+          },
+          "per_class": {
+            "SE": {
+              "tp": 20,
+              "fp": 27,
+              "fn": 36,
+              "predicted": 47,
+              "gold": 56,
+              "precision": {
+                "value": 0.425531914893617,
+                "numerator": 20,
+                "denominator": 47,
+                "eligible_utterances": 177
+              },
+              "recall": {
+                "value": 0.35714285714285715,
+                "numerator": 20,
+                "denominator": 56,
+                "eligible_utterances": 177
+              },
+              "f1": {
+                "value": 0.3883495145631068,
+                "numerator": 40,
+                "denominator": 103,
+                "eligible_utterances": 177
+              },
+              "support": 56
+            },
+            "TSS": {
+              "tp": 4,
+              "fp": 9,
+              "fn": 75,
+              "predicted": 13,
+              "gold": 79,
+              "precision": {
+                "value": 0.3076923076923077,
+                "numerator": 4,
+                "denominator": 13,
+                "eligible_utterances": 177
+              },
+              "recall": {
+                "value": 0.05063291139240506,
+                "numerator": 4,
+                "denominator": 79,
+                "eligible_utterances": 177
+              },
+              "f1": {
+                "value": 0.08695652173913043,
+                "numerator": 8,
+                "denominator": 92,
+                "eligible_utterances": 177
+              },
+              "support": 79
+            },
+            "TE": {
+              "tp": 0,
+              "fp": 1,
+              "fn": 59,
+              "predicted": 1,
+              "gold": 59,
+              "precision": {
+                "value": 0.0,
+                "numerator": 0,
+                "denominator": 1,
+                "eligible_utterances": 177
+              },
+              "recall": {
+                "value": 0.0,
+                "numerator": 0,
+                "denominator": 59,
+                "eligible_utterances": 177
+              },
+              "f1": {
+                "value": 0.0,
+                "numerator": 0,
+                "denominator": 60,
+                "eligible_utterances": 177
+              },
+              "support": 59
+            },
+            "NM": {
+              "tp": 18,
+              "fp": 0,
+              "fn": 44,
+              "predicted": 18,
+              "gold": 62,
+              "precision": {
+                "value": 1.0,
+                "numerator": 18,
+                "denominator": 18,
+                "eligible_utterances": 177
+              },
+              "recall": {
+                "value": 0.2903225806451613,
+                "numerator": 18,
+                "denominator": 62,
+                "eligible_utterances": 177
+              },
+              "f1": {
+                "value": 0.45,
+                "numerator": 36,
+                "denominator": 80,
+                "eligible_utterances": 177
+              },
+              "support": 62
+            },
+            "NULL": {
+              "tp": 346,
+              "fp": 194,
+              "fn": 17,
+              "predicted": 540,
+              "gold": 363,
+              "precision": {
+                "value": 0.6407407407407407,
+                "numerator": 346,
+                "denominator": 540,
+                "eligible_utterances": 177
+              },
+              "recall": {
+                "value": 0.953168044077135,
+                "numerator": 346,
+                "denominator": 363,
+                "eligible_utterances": 177
+              },
+              "f1": {
+                "value": 0.7663344407530454,
+                "numerator": 692,
+                "denominator": 903,
+                "eligible_utterances": 177
+              },
+              "support": 363
+            }
+          },
+          "macro_f1": {
+            "five_labels": {
+              "value": 0.3383280954110565,
+              "denominator": 5,
+              "defined_class_scores": 5,
+              "eligible_utterances": 177
+            },
+            "four_acts": {
+              "value": 0.2313265090755593,
+              "denominator": 4,
+              "defined_class_scores": 4,
+              "eligible_utterances": 177
+            },
+            "eligible_nodes": 619
+          },
+          "leaf_macro_f1": {
+            "five_labels": {
+              "value": 0.29986436679935136,
+              "denominator": 5,
+              "defined_class_scores": 5,
+              "eligible_utterances": 177
+            },
+            "four_acts": {
+              "value": 0.18120300751879698,
+              "denominator": 4,
+              "defined_class_scores": 4,
+              "eligible_utterances": 177
+            },
+            "eligible_nodes": 398
+          },
+          "internal_macro_f1": {
+            "five_labels": {
+              "value": 0.27847839640097954,
+              "denominator": 5,
+              "defined_class_scores": 5,
+              "eligible_utterances": 111
+            },
+            "four_acts": {
+              "value": 0.16081277213352685,
+              "denominator": 4,
+              "defined_class_scores": 4,
+              "eligible_utterances": 111
+            },
+            "eligible_nodes": 221
+          },
+          "confusion_matrix": {
+            "labels": [
+              "SE",
+              "TSS",
+              "TE",
+              "NM",
+              "NULL"
+            ],
+            "counts": [
+              [
+                20,
+                2,
+                0,
+                0,
+                34
+              ],
+              [
+                8,
+                4,
+                0,
+                0,
+                67
+              ],
+              [
+                4,
+                1,
+                0,
+                0,
+                54
+              ],
+              [
+                4,
+                1,
+                0,
+                18,
+                39
+              ],
+              [
+                11,
+                5,
+                1,
+                0,
+                346
+              ]
+            ],
+            "eligible_nodes": 619,
+            "eligible_utterances": 177
+          }
+        },
+        "joint": {
+          "all_nodes": {
+            "tp": 369,
+            "fp": 250,
+            "fn": 250,
+            "predicted": 619,
+            "gold": 619,
+            "precision": {
+              "value": 0.5961227786752827,
+              "numerator": 369,
+              "denominator": 619,
+              "eligible_utterances": 177
+            },
+            "recall": {
+              "value": 0.5961227786752827,
+              "numerator": 369,
+              "denominator": 619,
+              "eligible_utterances": 177
+            },
+            "f1": {
+              "value": 0.5961227786752827,
+              "numerator": 738,
+              "denominator": 1238,
+              "eligible_utterances": 177
+            }
+          },
+          "non_null": {
+            "tp": 41,
+            "fp": 38,
+            "fn": 215,
+            "predicted": 79,
+            "gold": 256,
+            "precision": {
+              "value": 0.5189873417721519,
+              "numerator": 41,
+              "denominator": 79,
+              "eligible_utterances": 177
+            },
+            "recall": {
+              "value": 0.16015625,
+              "numerator": 41,
+              "denominator": 256,
+              "eligible_utterances": 177
+            },
+            "f1": {
+              "value": 0.24477611940298508,
+              "numerator": 82,
+              "denominator": 335,
+              "eligible_utterances": 177
+            }
+          },
+          "leaf_non_null": {
+            "tp": 22,
+            "fp": 6,
+            "fn": 134,
+            "predicted": 28,
+            "gold": 156,
+            "precision": {
+              "value": 0.7857142857142857,
+              "numerator": 22,
+              "denominator": 28,
+              "eligible_utterances": 177
+            },
+            "recall": {
+              "value": 0.14102564102564102,
+              "numerator": 22,
+              "denominator": 156,
+              "eligible_utterances": 177
+            },
+            "f1": {
+              "value": 0.2391304347826087,
+              "numerator": 44,
+              "denominator": 184,
+              "eligible_utterances": 177
+            }
+          },
+          "internal_non_null": {
+            "tp": 19,
+            "fp": 32,
+            "fn": 81,
+            "predicted": 51,
+            "gold": 100,
+            "precision": {
+              "value": 0.37254901960784315,
+              "numerator": 19,
+              "denominator": 51,
+              "eligible_utterances": 111
+            },
+            "recall": {
+              "value": 0.19,
+              "numerator": 19,
+              "denominator": 100,
+              "eligible_utterances": 111
+            },
+            "f1": {
+              "value": 0.25165562913907286,
+              "numerator": 38,
+              "denominator": 151,
+              "eligible_utterances": 111
+            }
+          },
+          "per_class": {
+            "SE": {
+              "tp": 19,
+              "fp": 31,
+              "fn": 37,
+              "predicted": 50,
+              "gold": 56,
+              "precision": {
+                "value": 0.38,
+                "numerator": 19,
+                "denominator": 50,
+                "eligible_utterances": 177
+              },
+              "recall": {
+                "value": 0.3392857142857143,
+                "numerator": 19,
+                "denominator": 56,
+                "eligible_utterances": 177
+              },
+              "f1": {
+                "value": 0.3584905660377358,
+                "numerator": 38,
+                "denominator": 106,
+                "eligible_utterances": 177
+              }
+            },
+            "TSS": {
+              "tp": 4,
+              "fp": 7,
+              "fn": 75,
+              "predicted": 11,
+              "gold": 79,
+              "precision": {
+                "value": 0.36363636363636365,
+                "numerator": 4,
+                "denominator": 11,
+                "eligible_utterances": 177
+              },
+              "recall": {
+                "value": 0.05063291139240506,
+                "numerator": 4,
+                "denominator": 79,
+                "eligible_utterances": 177
+              },
+              "f1": {
+                "value": 0.08888888888888889,
+                "numerator": 8,
+                "denominator": 90,
+                "eligible_utterances": 177
+              }
+            },
+            "TE": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 59,
+              "predicted": 0,
+              "gold": 59,
+              "precision": {
+                "value": "N/A",
+                "numerator": 0,
+                "denominator": 0,
+                "eligible_utterances": 177
+              },
+              "recall": {
+                "value": 0.0,
+                "numerator": 0,
+                "denominator": 59,
+                "eligible_utterances": 177
+              },
+              "f1": {
+                "value": 0.0,
+                "numerator": 0,
+                "denominator": 59,
+                "eligible_utterances": 177
+              }
+            },
+            "NM": {
+              "tp": 18,
+              "fp": 0,
+              "fn": 44,
+              "predicted": 18,
+              "gold": 62,
+              "precision": {
+                "value": 1.0,
+                "numerator": 18,
+                "denominator": 18,
+                "eligible_utterances": 177
+              },
+              "recall": {
+                "value": 0.2903225806451613,
+                "numerator": 18,
+                "denominator": 62,
+                "eligible_utterances": 177
+              },
+              "f1": {
+                "value": 0.45,
+                "numerator": 36,
+                "denominator": 80,
+                "eligible_utterances": 177
+              }
+            },
+            "NULL": {
+              "tp": 328,
+              "fp": 212,
+              "fn": 35,
+              "predicted": 540,
+              "gold": 363,
+              "precision": {
+                "value": 0.6074074074074074,
+                "numerator": 328,
+                "denominator": 540,
+                "eligible_utterances": 177
+              },
+              "recall": {
+                "value": 0.9035812672176309,
+                "numerator": 328,
+                "denominator": 363,
+                "eligible_utterances": 177
+              },
+              "f1": {
+                "value": 0.7264673311184939,
+                "numerator": 656,
+                "denominator": 903,
+                "eligible_utterances": 177
+              }
+            }
+          },
+          "strict_all": {
+            "value": 0.1016949152542373,
+            "numerator": 18,
+            "denominator": 177,
+            "eligible_utterances": 177
+          },
+          "strict_multi_clause": {
+            "value": 0.07207207207207207,
+            "numerator": 8,
+            "denominator": 111,
+            "eligible_utterances": 111
+          }
+        },
+        "leaf": {
+          "accuracy": {
+            "value": 0.6507537688442211,
+            "numerator": 259,
+            "denominator": 398,
+            "eligible_utterances": 177
+          },
+          "macro_f1": {
+            "five_labels": {
+              "value": 0.29986436679935136,
+              "denominator": 5,
+              "defined_class_scores": 5,
+              "eligible_utterances": 177
+            },
+            "four_acts": {
+              "value": 0.18120300751879698,
+              "denominator": 4,
+              "defined_class_scores": 4,
+              "eligible_utterances": 177
+            },
+            "eligible_nodes": 398
+          },
+          "per_class": {
+            "SE": {
+              "tp": 4,
+              "fp": 6,
+              "fn": 24,
+              "predicted": 10,
+              "gold": 28,
+              "precision": {
+                "value": 0.4,
+                "numerator": 4,
+                "denominator": 10,
+                "eligible_utterances": 177
+              },
+              "recall": {
+                "value": 0.14285714285714285,
+                "numerator": 4,
+                "denominator": 28,
+                "eligible_utterances": 177
+              },
+              "f1": {
+                "value": 0.21052631578947367,
+                "numerator": 8,
+                "denominator": 38,
+                "eligible_utterances": 177
+              },
+              "support": 28
+            },
+            "TSS": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 39,
+              "predicted": 0,
+              "gold": 39,
+              "precision": {
+                "value": "N/A",
+                "numerator": 0,
+                "denominator": 0,
+                "eligible_utterances": 177
+              },
+              "recall": {
+                "value": 0.0,
+                "numerator": 0,
+                "denominator": 39,
+                "eligible_utterances": 177
+              },
+              "f1": {
+                "value": 0.0,
+                "numerator": 0,
+                "denominator": 39,
+                "eligible_utterances": 177
+              },
+              "support": 39
+            },
+            "TE": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 37,
+              "predicted": 0,
+              "gold": 37,
+              "precision": {
+                "value": "N/A",
+                "numerator": 0,
+                "denominator": 0,
+                "eligible_utterances": 177
+              },
+              "recall": {
+                "value": 0.0,
+                "numerator": 0,
+                "denominator": 37,
+                "eligible_utterances": 177
+              },
+              "f1": {
+                "value": 0.0,
+                "numerator": 0,
+                "denominator": 37,
+                "eligible_utterances": 177
+              },
+              "support": 37
+            },
+            "NM": {
+              "tp": 18,
+              "fp": 0,
+              "fn": 34,
+              "predicted": 18,
+              "gold": 52,
+              "precision": {
+                "value": 1.0,
+                "numerator": 18,
+                "denominator": 18,
+                "eligible_utterances": 177
+              },
+              "recall": {
+                "value": 0.34615384615384615,
+                "numerator": 18,
+                "denominator": 52,
+                "eligible_utterances": 177
+              },
+              "f1": {
+                "value": 0.5142857142857142,
+                "numerator": 36,
+                "denominator": 70,
+                "eligible_utterances": 177
+              },
+              "support": 52
+            },
+            "NULL": {
+              "tp": 237,
+              "fp": 133,
+              "fn": 5,
+              "predicted": 370,
+              "gold": 242,
+              "precision": {
+                "value": 0.6405405405405405,
+                "numerator": 237,
+                "denominator": 370,
+                "eligible_utterances": 177
+              },
+              "recall": {
+                "value": 0.9793388429752066,
+                "numerator": 237,
+                "denominator": 242,
+                "eligible_utterances": 177
+              },
+              "f1": {
+                "value": 0.7745098039215687,
+                "numerator": 474,
+                "denominator": 612,
+                "eligible_utterances": 177
+              },
+              "support": 242
+            }
+          },
+          "confusion_matrix": {
+            "labels": [
+              "SE",
+              "TSS",
+              "TE",
+              "NM",
+              "NULL"
+            ],
+            "counts": [
+              [
+                4,
+                0,
+                0,
+                0,
+                24
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                39
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                37
+              ],
+              [
+                1,
+                0,
+                0,
+                18,
+                33
+              ],
+              [
+                5,
+                0,
+                0,
+                0,
+                237
+              ]
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "selected": {
+    "order": 3,
+    "iteration": 20,
+    "checkpoint": {
+      "configuration_identity": "d6e4b8083f90bef07aca4ca102000ed4f41541aa0669f4f14a93267b0c309827",
+      "iteration": 20,
+      "objective": 2.0627691962953776,
+      "parameters_sha256": "4bd66c175514b3b7f86a4ea94973414002494c793825c9e1aeb65b7812c462b8",
+      "state_kind": "parameters_only"
+    },
+    "parameters_path": "checkpoints/iteration-000020/theta.npy",
+    "validation": {
+      "structure": {
+        "including_root": {
+          "tp": 195,
+          "fp": 26,
+          "fn": 26,
+          "predicted": 221,
+          "gold": 221,
+          "precision": {
+            "value": 0.8823529411764706,
+            "numerator": 195,
+            "denominator": 221,
+            "eligible_utterances": 111
+          },
+          "recall": {
+            "value": 0.8823529411764706,
+            "numerator": 195,
+            "denominator": 221,
+            "eligible_utterances": 111
+          },
+          "f1": {
+            "value": 0.8823529411764706,
+            "numerator": 390,
+            "denominator": 442,
+            "eligible_utterances": 111
+          }
+        },
+        "excluding_root": {
+          "tp": 84,
+          "fp": 26,
+          "fn": 26,
+          "predicted": 110,
+          "gold": 110,
+          "precision": {
+            "value": 0.7636363636363637,
+            "numerator": 84,
+            "denominator": 110,
+            "eligible_utterances": 57
+          },
+          "recall": {
+            "value": 0.7636363636363637,
+            "numerator": 84,
+            "denominator": 110,
+            "eligible_utterances": 57
+          },
+          "f1": {
+            "value": 0.7636363636363637,
+            "numerator": 168,
+            "denominator": 220,
+            "eligible_utterances": 57
+          }
+        },
+        "exact_n_ge_2": {
+          "value": 0.8198198198198198,
+          "numerator": 91,
+          "denominator": 111,
+          "eligible_utterances": 111
+        },
+        "exact_n_ge_3": {
+          "value": 0.6491228070175439,
+          "numerator": 37,
+          "denominator": 57,
+          "eligible_utterances": 57
+        }
+      },
+      "oracle": {
+        "accuracy": {
+          "value": 0.6268174474959612,
+          "numerator": 388,
+          "denominator": 619,
+          "eligible_utterances": 177
+        },
+        "per_class": {
+          "SE": {
+            "tp": 20,
+            "fp": 27,
+            "fn": 36,
+            "predicted": 47,
+            "gold": 56,
+            "precision": {
+              "value": 0.425531914893617,
+              "numerator": 20,
+              "denominator": 47,
+              "eligible_utterances": 177
+            },
+            "recall": {
+              "value": 0.35714285714285715,
+              "numerator": 20,
+              "denominator": 56,
+              "eligible_utterances": 177
+            },
+            "f1": {
+              "value": 0.3883495145631068,
+              "numerator": 40,
+              "denominator": 103,
+              "eligible_utterances": 177
+            },
+            "support": 56
+          },
+          "TSS": {
+            "tp": 4,
+            "fp": 9,
+            "fn": 75,
+            "predicted": 13,
+            "gold": 79,
+            "precision": {
+              "value": 0.3076923076923077,
+              "numerator": 4,
+              "denominator": 13,
+              "eligible_utterances": 177
+            },
+            "recall": {
+              "value": 0.05063291139240506,
+              "numerator": 4,
+              "denominator": 79,
+              "eligible_utterances": 177
+            },
+            "f1": {
+              "value": 0.08695652173913043,
+              "numerator": 8,
+              "denominator": 92,
+              "eligible_utterances": 177
+            },
+            "support": 79
+          },
+          "TE": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 59,
+            "predicted": 1,
+            "gold": 59,
+            "precision": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 1,
+              "eligible_utterances": 177
+            },
+            "recall": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 59,
+              "eligible_utterances": 177
+            },
+            "f1": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 60,
+              "eligible_utterances": 177
+            },
+            "support": 59
+          },
+          "NM": {
+            "tp": 18,
+            "fp": 0,
+            "fn": 44,
+            "predicted": 18,
+            "gold": 62,
+            "precision": {
+              "value": 1.0,
+              "numerator": 18,
+              "denominator": 18,
+              "eligible_utterances": 177
+            },
+            "recall": {
+              "value": 0.2903225806451613,
+              "numerator": 18,
+              "denominator": 62,
+              "eligible_utterances": 177
+            },
+            "f1": {
+              "value": 0.45,
+              "numerator": 36,
+              "denominator": 80,
+              "eligible_utterances": 177
+            },
+            "support": 62
+          },
+          "NULL": {
+            "tp": 346,
+            "fp": 194,
+            "fn": 17,
+            "predicted": 540,
+            "gold": 363,
+            "precision": {
+              "value": 0.6407407407407407,
+              "numerator": 346,
+              "denominator": 540,
+              "eligible_utterances": 177
+            },
+            "recall": {
+              "value": 0.953168044077135,
+              "numerator": 346,
+              "denominator": 363,
+              "eligible_utterances": 177
+            },
+            "f1": {
+              "value": 0.7663344407530454,
+              "numerator": 692,
+              "denominator": 903,
+              "eligible_utterances": 177
+            },
+            "support": 363
+          }
+        },
+        "macro_f1": {
+          "five_labels": {
+            "value": 0.3383280954110565,
+            "denominator": 5,
+            "defined_class_scores": 5,
+            "eligible_utterances": 177
+          },
+          "four_acts": {
+            "value": 0.2313265090755593,
+            "denominator": 4,
+            "defined_class_scores": 4,
+            "eligible_utterances": 177
+          },
+          "eligible_nodes": 619
+        },
+        "leaf_macro_f1": {
+          "five_labels": {
+            "value": 0.29986436679935136,
+            "denominator": 5,
+            "defined_class_scores": 5,
+            "eligible_utterances": 177
+          },
+          "four_acts": {
+            "value": 0.18120300751879698,
+            "denominator": 4,
+            "defined_class_scores": 4,
+            "eligible_utterances": 177
+          },
+          "eligible_nodes": 398
+        },
+        "internal_macro_f1": {
+          "five_labels": {
+            "value": 0.27847839640097954,
+            "denominator": 5,
+            "defined_class_scores": 5,
+            "eligible_utterances": 111
+          },
+          "four_acts": {
+            "value": 0.16081277213352685,
+            "denominator": 4,
+            "defined_class_scores": 4,
+            "eligible_utterances": 111
+          },
+          "eligible_nodes": 221
+        },
+        "confusion_matrix": {
+          "labels": [
+            "SE",
+            "TSS",
+            "TE",
+            "NM",
+            "NULL"
+          ],
+          "counts": [
+            [
+              20,
+              2,
+              0,
+              0,
+              34
+            ],
+            [
+              8,
+              4,
+              0,
+              0,
+              67
+            ],
+            [
+              4,
+              1,
+              0,
+              0,
+              54
+            ],
+            [
+              4,
+              1,
+              0,
+              18,
+              39
+            ],
+            [
+              11,
+              5,
+              1,
+              0,
+              346
+            ]
+          ],
+          "eligible_nodes": 619,
+          "eligible_utterances": 177
+        }
+      },
+      "joint": {
+        "all_nodes": {
+          "tp": 369,
+          "fp": 250,
+          "fn": 250,
+          "predicted": 619,
+          "gold": 619,
+          "precision": {
+            "value": 0.5961227786752827,
+            "numerator": 369,
+            "denominator": 619,
+            "eligible_utterances": 177
+          },
+          "recall": {
+            "value": 0.5961227786752827,
+            "numerator": 369,
+            "denominator": 619,
+            "eligible_utterances": 177
+          },
+          "f1": {
+            "value": 0.5961227786752827,
+            "numerator": 738,
+            "denominator": 1238,
+            "eligible_utterances": 177
+          }
+        },
+        "non_null": {
+          "tp": 41,
+          "fp": 38,
+          "fn": 215,
+          "predicted": 79,
+          "gold": 256,
+          "precision": {
+            "value": 0.5189873417721519,
+            "numerator": 41,
+            "denominator": 79,
+            "eligible_utterances": 177
+          },
+          "recall": {
+            "value": 0.16015625,
+            "numerator": 41,
+            "denominator": 256,
+            "eligible_utterances": 177
+          },
+          "f1": {
+            "value": 0.24477611940298508,
+            "numerator": 82,
+            "denominator": 335,
+            "eligible_utterances": 177
+          }
+        },
+        "leaf_non_null": {
+          "tp": 22,
+          "fp": 6,
+          "fn": 134,
+          "predicted": 28,
+          "gold": 156,
+          "precision": {
+            "value": 0.7857142857142857,
+            "numerator": 22,
+            "denominator": 28,
+            "eligible_utterances": 177
+          },
+          "recall": {
+            "value": 0.14102564102564102,
+            "numerator": 22,
+            "denominator": 156,
+            "eligible_utterances": 177
+          },
+          "f1": {
+            "value": 0.2391304347826087,
+            "numerator": 44,
+            "denominator": 184,
+            "eligible_utterances": 177
+          }
+        },
+        "internal_non_null": {
+          "tp": 19,
+          "fp": 32,
+          "fn": 81,
+          "predicted": 51,
+          "gold": 100,
+          "precision": {
+            "value": 0.37254901960784315,
+            "numerator": 19,
+            "denominator": 51,
+            "eligible_utterances": 111
+          },
+          "recall": {
+            "value": 0.19,
+            "numerator": 19,
+            "denominator": 100,
+            "eligible_utterances": 111
+          },
+          "f1": {
+            "value": 0.25165562913907286,
+            "numerator": 38,
+            "denominator": 151,
+            "eligible_utterances": 111
+          }
+        },
+        "per_class": {
+          "SE": {
+            "tp": 19,
+            "fp": 31,
+            "fn": 37,
+            "predicted": 50,
+            "gold": 56,
+            "precision": {
+              "value": 0.38,
+              "numerator": 19,
+              "denominator": 50,
+              "eligible_utterances": 177
+            },
+            "recall": {
+              "value": 0.3392857142857143,
+              "numerator": 19,
+              "denominator": 56,
+              "eligible_utterances": 177
+            },
+            "f1": {
+              "value": 0.3584905660377358,
+              "numerator": 38,
+              "denominator": 106,
+              "eligible_utterances": 177
+            }
+          },
+          "TSS": {
+            "tp": 4,
+            "fp": 7,
+            "fn": 75,
+            "predicted": 11,
+            "gold": 79,
+            "precision": {
+              "value": 0.36363636363636365,
+              "numerator": 4,
+              "denominator": 11,
+              "eligible_utterances": 177
+            },
+            "recall": {
+              "value": 0.05063291139240506,
+              "numerator": 4,
+              "denominator": 79,
+              "eligible_utterances": 177
+            },
+            "f1": {
+              "value": 0.08888888888888889,
+              "numerator": 8,
+              "denominator": 90,
+              "eligible_utterances": 177
+            }
+          },
+          "TE": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 59,
+            "predicted": 0,
+            "gold": 59,
+            "precision": {
+              "value": "N/A",
+              "numerator": 0,
+              "denominator": 0,
+              "eligible_utterances": 177
+            },
+            "recall": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 59,
+              "eligible_utterances": 177
+            },
+            "f1": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 59,
+              "eligible_utterances": 177
+            }
+          },
+          "NM": {
+            "tp": 18,
+            "fp": 0,
+            "fn": 44,
+            "predicted": 18,
+            "gold": 62,
+            "precision": {
+              "value": 1.0,
+              "numerator": 18,
+              "denominator": 18,
+              "eligible_utterances": 177
+            },
+            "recall": {
+              "value": 0.2903225806451613,
+              "numerator": 18,
+              "denominator": 62,
+              "eligible_utterances": 177
+            },
+            "f1": {
+              "value": 0.45,
+              "numerator": 36,
+              "denominator": 80,
+              "eligible_utterances": 177
+            }
+          },
+          "NULL": {
+            "tp": 328,
+            "fp": 212,
+            "fn": 35,
+            "predicted": 540,
+            "gold": 363,
+            "precision": {
+              "value": 0.6074074074074074,
+              "numerator": 328,
+              "denominator": 540,
+              "eligible_utterances": 177
+            },
+            "recall": {
+              "value": 0.9035812672176309,
+              "numerator": 328,
+              "denominator": 363,
+              "eligible_utterances": 177
+            },
+            "f1": {
+              "value": 0.7264673311184939,
+              "numerator": 656,
+              "denominator": 903,
+              "eligible_utterances": 177
+            }
+          }
+        },
+        "strict_all": {
+          "value": 0.1016949152542373,
+          "numerator": 18,
+          "denominator": 177,
+          "eligible_utterances": 177
+        },
+        "strict_multi_clause": {
+          "value": 0.07207207207207207,
+          "numerator": 8,
+          "denominator": 111,
+          "eligible_utterances": 111
+        }
+      },
+      "leaf": {
+        "accuracy": {
+          "value": 0.6507537688442211,
+          "numerator": 259,
+          "denominator": 398,
+          "eligible_utterances": 177
+        },
+        "macro_f1": {
+          "five_labels": {
+            "value": 0.29986436679935136,
+            "denominator": 5,
+            "defined_class_scores": 5,
+            "eligible_utterances": 177
+          },
+          "four_acts": {
+            "value": 0.18120300751879698,
+            "denominator": 4,
+            "defined_class_scores": 4,
+            "eligible_utterances": 177
+          },
+          "eligible_nodes": 398
+        },
+        "per_class": {
+          "SE": {
+            "tp": 4,
+            "fp": 6,
+            "fn": 24,
+            "predicted": 10,
+            "gold": 28,
+            "precision": {
+              "value": 0.4,
+              "numerator": 4,
+              "denominator": 10,
+              "eligible_utterances": 177
+            },
+            "recall": {
+              "value": 0.14285714285714285,
+              "numerator": 4,
+              "denominator": 28,
+              "eligible_utterances": 177
+            },
+            "f1": {
+              "value": 0.21052631578947367,
+              "numerator": 8,
+              "denominator": 38,
+              "eligible_utterances": 177
+            },
+            "support": 28
+          },
+          "TSS": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 39,
+            "predicted": 0,
+            "gold": 39,
+            "precision": {
+              "value": "N/A",
+              "numerator": 0,
+              "denominator": 0,
+              "eligible_utterances": 177
+            },
+            "recall": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 39,
+              "eligible_utterances": 177
+            },
+            "f1": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 39,
+              "eligible_utterances": 177
+            },
+            "support": 39
+          },
+          "TE": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 37,
+            "predicted": 0,
+            "gold": 37,
+            "precision": {
+              "value": "N/A",
+              "numerator": 0,
+              "denominator": 0,
+              "eligible_utterances": 177
+            },
+            "recall": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 37,
+              "eligible_utterances": 177
+            },
+            "f1": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 37,
+              "eligible_utterances": 177
+            },
+            "support": 37
+          },
+          "NM": {
+            "tp": 18,
+            "fp": 0,
+            "fn": 34,
+            "predicted": 18,
+            "gold": 52,
+            "precision": {
+              "value": 1.0,
+              "numerator": 18,
+              "denominator": 18,
+              "eligible_utterances": 177
+            },
+            "recall": {
+              "value": 0.34615384615384615,
+              "numerator": 18,
+              "denominator": 52,
+              "eligible_utterances": 177
+            },
+            "f1": {
+              "value": 0.5142857142857142,
+              "numerator": 36,
+              "denominator": 70,
+              "eligible_utterances": 177
+            },
+            "support": 52
+          },
+          "NULL": {
+            "tp": 237,
+            "fp": 133,
+            "fn": 5,
+            "predicted": 370,
+            "gold": 242,
+            "precision": {
+              "value": 0.6405405405405405,
+              "numerator": 237,
+              "denominator": 370,
+              "eligible_utterances": 177
+            },
+            "recall": {
+              "value": 0.9793388429752066,
+              "numerator": 237,
+              "denominator": 242,
+              "eligible_utterances": 177
+            },
+            "f1": {
+              "value": 0.7745098039215687,
+              "numerator": 474,
+              "denominator": 612,
+              "eligible_utterances": 177
+            },
+            "support": 242
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "SE",
+            "TSS",
+            "TE",
+            "NM",
+            "NULL"
+          ],
+          "counts": [
+            [
+              4,
+              0,
+              0,
+              0,
+              24
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              39
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              37
+            ],
+            [
+              1,
+              0,
+              0,
+              18,
+              33
+            ],
+            [
+              5,
+              0,
+              0,
+              0,
+              237
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "validation_utterances": 177,
+  "validation_leaves": 398
+}

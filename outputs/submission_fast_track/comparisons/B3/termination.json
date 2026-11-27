@@ -1,0 +1,25 @@
+{
+  "parser": {
+    "status": "success",
+    "iterations": 31,
+    "examples": 2288,
+    "class_counts": [
+      545,
+      1743
+    ],
+    "warnings": []
+  },
+  "node_classifier": {
+    "status": "success",
+    "iterations": 61,
+    "examples": 4313,
+    "class_counts": [
+      460,
+      543,
+      372,
+      538,
+      2400
+    ],
+    "warnings": []
+  }
+}

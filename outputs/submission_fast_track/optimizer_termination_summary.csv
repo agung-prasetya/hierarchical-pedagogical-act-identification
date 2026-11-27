@@ -1,0 +1,9 @@
+method,stage,status,optimizer_status,accepted_iterations,objective_evaluations,seconds,message
+P1,joint,line_search_failure,2,34,97,226.8716244730167,ABNORMAL: 
+B1,majority,no_optimizer,,,,,
+B2,leaf_classifier,success,,49,,,
+B3,parser,success,,31,,,
+B3,node_classifier,success,,61,,,
+A1,joint,line_search_failure,2,29,140,329.105780582875,ABNORMAL: 
+A2,joint,success,0,24,100,214.82656274037436,CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+C1,joint,line_search_failure,2,49,162,360.74544749222696,ABNORMAL: 

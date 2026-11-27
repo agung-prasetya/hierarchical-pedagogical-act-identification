@@ -1,0 +1,81 @@
+{
+  "method": "C1",
+  "job": {
+    "configuration": {
+      "model": "P1",
+      "encoder": "sentence-transformers/all-MiniLM-L12-v2",
+      "beta": 1.0,
+      "gamma": 0.5,
+      "lambda": 0.0001,
+      "seed": 42,
+      "optimizer": {
+        "method": "L-BFGS-B",
+        "jac": true,
+        "bounds": null,
+        "maxiter": 100,
+        "maxfun": 1000,
+        "maxcor": 10,
+        "maxls": 20,
+        "ftol": 1e-06,
+        "gtol": 1e-05
+      }
+    },
+    "smoke_size": null,
+    "encoder_revision": "a50ef00143b4d5391434df20ae11632588ac25be",
+    "embedding_cache_sha256": "0cf5e3fe7fdf5c81c5c8e9177aa274b8b458faa5c6ee16f27a52809c83d55f03",
+    "dataset_sha256": "049b098eae1dca57c62299a309f0357aeb65c66d1a72baa3f6cf2331f0387100",
+    "split_manifest_sha256": "97d5f6562b0b3e9258aba15a7e5f55a2938fc4ed2c4672c0f4f3fd674a6773c0",
+    "code_sha256": "aadc80461aeb501b6868130d8c5d1a5966e5362242fd16b3156ec3ab4bb03341",
+    "configuration_identity": "2d964ad382f6f2a06f6e85c8a1876230cee0d3874d93f92d0fb2b90a352ecd76",
+    "order": 0
+  },
+  "identity": "1c3fb7a448c24f46791081f3cf223ba2164ad5304a0ac263bc721efaaa0c96e6",
+  "code_sha256": {
+    "run_comparisons.py": "b8aaa8acc9694754ca2760a71d9fb8c9c6a58e85d8e8ffa9a6c6a6a3a55ed04e",
+    "evaluate_submission.py": "942bda049d4ec607586c15e782ac7e7f6f5ad88be03af65bd8b2ae3b716ed29d"
+  },
+  "environment": {
+    "python": "3.13.18",
+    "os": "Linux-6.8.0-101-generic-x86_64-with-glibc2.39",
+    "architecture": "x86_64",
+    "packages": {
+      "numpy": "2.4.4",
+      "scipy": "1.18.0",
+      "scikit-learn": "1.9.0",
+      "joblib": "1.5.3",
+      "threadpoolctl": "3.6.0",
+      "narwhals": "2.24.0",
+      "psutil": "7.2.2"
+    },
+    "threadpools": [
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 2,
+        "prefix": "libscipy_openblas",
+        "filepath": "/workspace/tutor_utterance/experiments/experiment12/.venv-core/lib/python3.13/site-packages/numpy.libs/libscipy_openblas64_-32a4b2a6.so",
+        "version": "0.3.31.188.0",
+        "threading_layer": "pthreads",
+        "architecture": "Haswell"
+      },
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 2,
+        "prefix": "libscipy_openblas",
+        "filepath": "/workspace/tutor_utterance/experiments/experiment12/.venv-core/lib/python3.13/site-packages/scipy.libs/libscipy_openblas-5f890258.so",
+        "version": "0.3.31.dev",
+        "threading_layer": "pthreads",
+        "architecture": "Haswell"
+      },
+      {
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "num_threads": 2,
+        "prefix": "libgomp",
+        "filepath": "/workspace/tutor_utterance/experiments/experiment12/.venv-core/lib/python3.13/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0",
+        "version": null
+      }
+    ]
+  }
+}

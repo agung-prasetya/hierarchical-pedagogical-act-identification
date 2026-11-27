@@ -1,0 +1,32 @@
+{
+  "job": {
+    "configuration": {
+      "model": "P1",
+      "encoder": "sentence-transformers/all-MiniLM-L6-v2",
+      "beta": 1.0,
+      "gamma": 0.5,
+      "lambda": 0.0001,
+      "seed": 42,
+      "optimizer": {
+        "method": "L-BFGS-B",
+        "jac": true,
+        "bounds": null,
+        "maxiter": 100,
+        "maxfun": 1000,
+        "maxcor": 10,
+        "maxls": 20,
+        "ftol": 1e-06,
+        "gtol": 1e-05
+      }
+    },
+    "smoke_size": null,
+    "encoder_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "embedding_cache_sha256": "f17c778015a235f032cc1901d75b6e425a1bc772b4e189fc98847124c8ca6349",
+    "dataset_sha256": "049b098eae1dca57c62299a309f0357aeb65c66d1a72baa3f6cf2331f0387100",
+    "split_manifest_sha256": "97d5f6562b0b3e9258aba15a7e5f55a2938fc4ed2c4672c0f4f3fd674a6773c0",
+    "code_sha256": "aadc80461aeb501b6868130d8c5d1a5966e5362242fd16b3156ec3ab4bb03341",
+    "configuration_identity": "b9206e8fd34d2668e3172d8957b593af96ea33ccc8b2cc86a0066edfbf4a87c3",
+    "order": 0
+  },
+  "warm_start": null
+}

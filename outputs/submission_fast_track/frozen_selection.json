@@ -1,0 +1,124 @@
+{
+  "selection_partition": "validation",
+  "job": {
+    "configuration": {
+      "model": "P1",
+      "encoder": "sentence-transformers/all-MiniLM-L6-v2",
+      "beta": 1.0,
+      "gamma": 0.5,
+      "lambda": 0.0001,
+      "seed": 42,
+      "optimizer": {
+        "method": "L-BFGS-B",
+        "jac": true,
+        "bounds": null,
+        "maxiter": 100,
+        "maxfun": 1000,
+        "maxcor": 10,
+        "maxls": 20,
+        "ftol": 1e-06,
+        "gtol": 1e-05
+      }
+    },
+    "smoke_size": null,
+    "encoder_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "embedding_cache_sha256": "f17c778015a235f032cc1901d75b6e425a1bc772b4e189fc98847124c8ca6349",
+    "dataset_sha256": "049b098eae1dca57c62299a309f0357aeb65c66d1a72baa3f6cf2331f0387100",
+    "split_manifest_sha256": "97d5f6562b0b3e9258aba15a7e5f55a2938fc4ed2c4672c0f4f3fd674a6773c0",
+    "code_sha256": "aadc80461aeb501b6868130d8c5d1a5966e5362242fd16b3156ec3ab4bb03341",
+    "configuration_identity": "b9206e8fd34d2668e3172d8957b593af96ea33ccc8b2cc86a0066edfbf4a87c3",
+    "order": 0
+  },
+  "P1": {
+    "iteration": 30,
+    "parameters_path": "checkpoints/iteration-000030/theta.npy",
+    "checkpoint": {
+      "configuration_identity": "b9206e8fd34d2668e3172d8957b593af96ea33ccc8b2cc86a0066edfbf4a87c3",
+      "iteration": 30,
+      "objective": 2.275981806872028,
+      "parameters_sha256": "b71ce2c07907357f1ddec92788e9467fe19b305abfc443a4be89ae4e3f17626a",
+      "state_kind": "parameters_only"
+    }
+  },
+  "B1": {
+    "majority_label": "NULL",
+    "tie_break": "canonical order",
+    "training_leaf_counts": {
+      "SE": 273,
+      "TSS": 301,
+      "TE": 219,
+      "NM": 459,
+      "NULL": 1567
+    }
+  },
+  "B2": {
+    "settings": {
+      "C": 1.0,
+      "l1_ratio": 0.0,
+      "random_state": 42,
+      "solver": "lbfgs",
+      "fit_intercept": true,
+      "class_weight": null,
+      "max_iter": 100,
+      "tol": 0.0001
+    },
+    "objective": "multinomial cross-entropy with L2",
+    "labels": [
+      "SE",
+      "TSS",
+      "TE",
+      "NM",
+      "NULL"
+    ],
+    "iterations": [
+      49
+    ],
+    "weights_path": "B2_weights.npz",
+    "sha256": "4c4e15c868700fa571b4e687b176e5b5813bbe0e3445f58c0a5c895e9e078644"
+  },
+  "evaluation_script_sha256": "942bda049d4ec607586c15e782ac7e7f6f5ad88be03af65bd8b2ae3b716ed29d",
+  "environment": {
+    "python": "3.13.18",
+    "os": "Linux-6.8.0-101-generic-x86_64-with-glibc2.39",
+    "architecture": "x86_64",
+    "packages": {
+      "numpy": "2.4.4",
+      "scipy": "1.18.0",
+      "scikit-learn": "1.9.0",
+      "joblib": "1.5.3",
+      "threadpoolctl": "3.6.0",
+      "narwhals": "2.24.0",
+      "psutil": "7.2.2"
+    },
+    "threadpools": [
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libscipy_openblas",
+        "filepath": "/workspace/tutor_utterance/experiments/experiment12/.venv-core/lib/python3.13/site-packages/numpy.libs/libscipy_openblas64_-32a4b2a6.so",
+        "version": "0.3.31.188.0",
+        "threading_layer": "pthreads",
+        "architecture": "Haswell"
+      },
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libscipy_openblas",
+        "filepath": "/workspace/tutor_utterance/experiments/experiment12/.venv-core/lib/python3.13/site-packages/scipy.libs/libscipy_openblas-5f890258.so",
+        "version": "0.3.31.dev",
+        "threading_layer": "pthreads",
+        "architecture": "Haswell"
+      },
+      {
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "num_threads": 1,
+        "prefix": "libgomp",
+        "filepath": "/workspace/tutor_utterance/experiments/experiment12/.venv-core/lib/python3.13/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0",
+        "version": null
+      }
+    ]
+  }
+}

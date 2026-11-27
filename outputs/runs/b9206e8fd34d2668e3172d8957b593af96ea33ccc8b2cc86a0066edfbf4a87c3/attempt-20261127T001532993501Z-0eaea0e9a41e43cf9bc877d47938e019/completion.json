@@ -1,0 +1,13 @@
+{
+  "configuration_identity": "b9206e8fd34d2668e3172d8957b593af96ea33ccc8b2cc86a0066edfbf4a87c3",
+  "status": "line_search_failure",
+  "artifacts": {
+    "diagnostics.json": "94dd1b9d77fa3bb5a3b1626b416c5e593af2f7d72f9798e026c0e70222869c32",
+    "environment.json": "95e1fc88c5bd696b4f6423df0a0b7c85740742d6e225ebd09626eca4eca1755e",
+    "history.json": "0bd19c8d67566481091cda5afe07250216a52dc9a368c9583c26c559a9c99885",
+    "resolved_config.json": "4a9566093759d110401624fac2a7eacd29e90e8de42a806fda98f7ca8f8aab7e",
+    "run.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "termination.json": "1b00e2da72b2b30b74c4e55481565eb5f0fcb37bae8af01a55ec23d0ed7170c6",
+    "usage.json": "f633c4c184035eb445c7479ad8357df7981c19d632ba0bd82fe6a9f18a2beca9"
+  }
+}

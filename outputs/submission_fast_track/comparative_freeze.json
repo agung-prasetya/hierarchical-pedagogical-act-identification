@@ -1,0 +1,84 @@
+{
+  "original_freeze_sha256": "c0fff30d36eab6a3f0d891892da3cb64c6d969ee6db86a41c957773278488f8f",
+  "partition": "validation",
+  "selection": "all verified multiples of five accepted iterations, Section 6 ranking, earliest iteration on ties",
+  "methods": {
+    "P1": {
+      "iteration": 30,
+      "parameters_path": "checkpoints/iteration-000030/theta.npy",
+      "checkpoint": {
+        "configuration_identity": "b9206e8fd34d2668e3172d8957b593af96ea33ccc8b2cc86a0066edfbf4a87c3",
+        "iteration": 30,
+        "objective": 2.275981806872028,
+        "parameters_sha256": "b71ce2c07907357f1ddec92788e9467fe19b305abfc443a4be89ae4e3f17626a",
+        "state_kind": "parameters_only"
+      }
+    },
+    "B1": {
+      "majority_label": "NULL",
+      "tie_break": "canonical order",
+      "training_leaf_counts": {
+        "SE": 273,
+        "TSS": 301,
+        "TE": 219,
+        "NM": 459,
+        "NULL": 1567
+      }
+    },
+    "B2": {
+      "settings": {
+        "C": 1.0,
+        "l1_ratio": 0.0,
+        "random_state": 42,
+        "solver": "lbfgs",
+        "fit_intercept": true,
+        "class_weight": null,
+        "max_iter": 100,
+        "tol": 0.0001
+      },
+      "objective": "multinomial cross-entropy with L2",
+      "labels": [
+        "SE",
+        "TSS",
+        "TE",
+        "NM",
+        "NULL"
+      ],
+      "iterations": [
+        49
+      ],
+      "weights_path": "B2_weights.npz",
+      "sha256": "4c4e15c868700fa571b4e687b176e5b5813bbe0e3445f58c0a5c895e9e078644"
+    },
+    "B3": {
+      "iteration": null,
+      "parameters_path": "comparisons/B3/weights.npz",
+      "parameters_sha256": "aaecd8e30cf9f1b4665a9a0489ae094fd27b3162866a1bfc0409ab70d13e88aa",
+      "configuration_sha256": "691b9d53ada50d7f9a7a463f26ffe9e4297cc8ac7ee43c532d980e5fced837f6",
+      "validation_results_sha256": "ba2cf1519381d1e895d28e8670952ca1cb782ea53ce3b9d9b36ff55efc5f33c0"
+    },
+    "A1": {
+      "iteration": 25,
+      "parameters_path": "comparisons/A1/checkpoints/iteration-000025/theta.npy",
+      "parameters_sha256": "fa279dc84f067a8bf0bcc8a40e6e34f5ba1013545587b30ae67495dde3d85437",
+      "configuration_sha256": "f8a34c9551a1e1df0c0ab4051aeeae3694aaff3ad981b60958773f9a165861a1",
+      "validation_results_sha256": "77055732b1d34c7ddcb5279afdc2d261ad2d5c1c33c8bcd4b36f14c791cf8798"
+    },
+    "A2": {
+      "iteration": 20,
+      "parameters_path": "comparisons/A2/checkpoints/iteration-000020/theta.npy",
+      "parameters_sha256": "4bd66c175514b3b7f86a4ea94973414002494c793825c9e1aeb65b7812c462b8",
+      "configuration_sha256": "6ab305645c66a715824874db48f07ce9d47e053e2b41f27fd848da924faa7cfe",
+      "validation_results_sha256": "fcabdfcfefc687e62897eb36244ebff22655620d6b3844a74416270028ae5c25"
+    },
+    "C1": {
+      "iteration": 35,
+      "parameters_path": "comparisons/C1/checkpoints/iteration-000035/theta.npy",
+      "parameters_sha256": "37a9c500c0dc004c1c5b48cf91943513493e60f454ef644b94f88a8b50b39dd5",
+      "configuration_sha256": "731b1198196635b2295c7f707a427be6bb4d1e1d996d45cf1804a19c9ecb2254",
+      "validation_results_sha256": "1f792164fdc7027216899da290ef8c453706ed130066e4e3249d9efd4b6703eb"
+    }
+  },
+  "status": "complete",
+  "protocol_sha256": "4613847658cc05c5f67af96b6428338799c6a7bd6745bac15f72f09312f061c3"
+}

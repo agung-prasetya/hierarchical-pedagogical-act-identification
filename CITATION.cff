@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "Please cite the research manuscript when using these experiment artifacts."
+title: "Pedagogical Act Identification in Teacher Utterances as Discriminative Parsing"
+type: software
+authors:
+  - given-names: Agung
+    family-names: Prasetya
+  - given-names: Morteza
+    family-names: Saberi
+  - given-names: Umi Laili
+    family-names: Yuhana
+  - given-names: Berlian
+    family-names: Al Kindhi
+repository-code: "https://github.com/agung-prasetya/hierarchical-pedagogical-act-identification"
+preferred-citation:
+  type: manuscript
+  title: "Pedagogical Act Identification in Teacher Utterances as Discriminative Parsing"
+  authors:
+    - given-names: Agung
+      family-names: Prasetya
+    - given-names: Morteza
+      family-names: Saberi
+    - given-names: Umi Laili
+      family-names: Yuhana
+    - given-names: Berlian
+      family-names: Al Kindhi

@@ -1,0 +1,9 @@
+# Only for separately authorized cache generation. Install the matching CPU
+# PyTorch 2.11.0 wheel first from the official CPU index. Cache-backed training
+# uses requirements-core.txt alone.
+-r requirements-core.txt
+sentence-transformers==6.3.0
+transformers==5.5.4
+huggingface-hub==1.10.2
+tokenizers==0.22.2
+safetensors==0.7.0

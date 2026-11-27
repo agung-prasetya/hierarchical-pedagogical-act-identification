@@ -1,0 +1,8 @@
+{
+  "status": "line_search_failure",
+  "message": "ABNORMAL: ",
+  "optimizer_status": 2,
+  "optimizer_duration_seconds": 226.8716244730167,
+  "objective_evaluations": 97,
+  "accepted_iterations": 34
+}

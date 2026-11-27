@@ -1,0 +1,172 @@
+[
+  {
+    "iteration": 1,
+    "evaluations_so_far": 3,
+    "objective": 3.368045355261325
+  },
+  {
+    "iteration": 2,
+    "evaluations_so_far": 4,
+    "objective": 3.3350026169149123
+  },
+  {
+    "iteration": 3,
+    "evaluations_so_far": 6,
+    "objective": 3.314890215141414
+  },
+  {
+    "iteration": 4,
+    "evaluations_so_far": 7,
+    "objective": 3.305826205745377
+  },
+  {
+    "iteration": 5,
+    "evaluations_so_far": 8,
+    "objective": 3.2873236614501544
+  },
+  {
+    "iteration": 6,
+    "evaluations_so_far": 9,
+    "objective": 3.1466697792641964
+  },
+  {
+    "iteration": 7,
+    "evaluations_so_far": 13,
+    "objective": 3.0626352295719332
+  },
+  {
+    "iteration": 8,
+    "evaluations_so_far": 15,
+    "objective": 3.0506093431749997
+  },
+  {
+    "iteration": 9,
+    "evaluations_so_far": 16,
+    "objective": 3.027787344359592
+  },
+  {
+    "iteration": 10,
+    "evaluations_so_far": 17,
+    "objective": 3.0182707438327405
+  },
+  {
+    "iteration": 11,
+    "evaluations_so_far": 18,
+    "objective": 3.0099819463262047
+  },
+  {
+    "iteration": 12,
+    "evaluations_so_far": 19,
+    "objective": 3.0011153662731913
+  },
+  {
+    "iteration": 13,
+    "evaluations_so_far": 20,
+    "objective": 2.9782548735947514
+  },
+  {
+    "iteration": 14,
+    "evaluations_so_far": 21,
+    "objective": 2.8965973232746807
+  },
+  {
+    "iteration": 15,
+    "evaluations_so_far": 23,
+    "objective": 2.8428240093459536
+  },
+  {
+    "iteration": 16,
+    "evaluations_so_far": 25,
+    "objective": 2.813302912370382
+  },
+  {
+    "iteration": 17,
+    "evaluations_so_far": 26,
+    "objective": 2.780965936899178
+  },
+  {
+    "iteration": 18,
+    "evaluations_so_far": 27,
+    "objective": 2.7174085189992643
+  },
+  {
+    "iteration": 19,
+    "evaluations_so_far": 29,
+    "objective": 2.6703858870076806
+  },
+  {
+    "iteration": 20,
+    "evaluations_so_far": 31,
+    "objective": 2.6402271819336964
+  },
+  {
+    "iteration": 21,
+    "evaluations_so_far": 32,
+    "objective": 2.6165229208196217
+  },
+  {
+    "iteration": 22,
+    "evaluations_so_far": 33,
+    "objective": 2.557404303178558
+  },
+  {
+    "iteration": 23,
+    "evaluations_so_far": 34,
+    "objective": 2.5464166946024838
+  },
+  {
+    "iteration": 24,
+    "evaluations_so_far": 35,
+    "objective": 2.514964756039326
+  },
+  {
+    "iteration": 25,
+    "evaluations_so_far": 36,
+    "objective": 2.4433476640205205
+  },
+  {
+    "iteration": 26,
+    "evaluations_so_far": 37,
+    "objective": 2.4048414503759394
+  },
+  {
+    "iteration": 27,
+    "evaluations_so_far": 38,
+    "objective": 2.365865277096388
+  },
+  {
+    "iteration": 28,
+    "evaluations_so_far": 39,
+    "objective": 2.3306757959523448
+  },
+  {
+    "iteration": 29,
+    "evaluations_so_far": 40,
+    "objective": 2.303106876794001
+  },
+  {
+    "iteration": 30,
+    "evaluations_so_far": 41,
+    "objective": 2.275981806872028
+  },
+  {
+    "iteration": 31,
+    "evaluations_so_far": 43,
+    "objective": 2.264559027495889
+  },
+  {
+    "iteration": 32,
+    "evaluations_so_far": 44,
+    "objective": 2.2351550530374427
+  },
+  {
+    "iteration": 33,
+    "evaluations_so_far": 46,
+    "objective": 2.232265377722238
+  },
+  {
+    "iteration": 34,
+    "evaluations_so_far": 57,
+    "objective": 2.231489344440681
+  }
+]

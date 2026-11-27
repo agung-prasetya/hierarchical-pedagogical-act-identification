@@ -1,0 +1,26 @@
+{
+  "training_utterances": 12,
+  "step": 1e-05,
+  "deterministic": true,
+  "directions": [
+    {
+      "stable": true,
+      "finite_difference": 0.6865032324165908,
+      "analytical": 0.6865032324570995,
+      "absolute_error": 4.0508707499498087e-11
+    },
+    {
+      "stable": true,
+      "finite_difference": 0.0024103122608920557,
+      "analytical": 0.002410312255113388,
+      "absolute_error": 5.778667908767909e-12
+    },
+    {
+      "stable": true,
+      "finite_difference": 0.0003719043073502348,
+      "analytical": 0.00037190427753039607,
+      "absolute_error": 2.981983870985541e-11
+    }
+  ],
+  "passed": true
+}
